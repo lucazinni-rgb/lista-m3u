@@ -22,7 +22,7 @@
   },
 
   // Gruppi da escludere del tutto (nome DOPO l'eventuale rinomina)
-  "hide_groups": ["JURGEN", "ATTENZIONE MOLTI LINK SPORTIVI", "PARTONO SOLO CON VPN", "PER FIRESTICK USARE WISEPLAY CON BROWSER", "CERCA BENE IN OGNI SEZIONE L'EVENTO", "PASQUALE ACE LINK", "NELLO SPECIAL SPORT ACESTREAM", "CORRY744 / Liste Gratuite Tv E Radio", "CORRY744 / Canali Tv Nazionali"],
+  "hide_groups": ["JURGEN", "ATTENZIONE MOLTI LINK SPORTIVI", "PARTONO SOLO CON VPN", "PER FIRESTICK USARE WISEPLAY CON BROWSER", "CERCA BENE IN OGNI SEZIONE L'EVENTO", "PASQUALE ACE LINK", "NELLO SPECIAL SPORT ACESTREAM", "CORRY744"],
 
   // Ordine dei gruppi nella lista; quelli non elencati vengono dopo
   "group_order": ["Preferiti"],
