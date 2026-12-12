@@ -1,192 +1,128 @@
-    except json.JSONDecodeError as exc:
-        raise ValueError(
-            f"Risposta né JSON né M3U da {safe_url(source)}; "
-            f"errore JSON: {exc}; contenuto: {content[:180]!r}"
-        ) from exc
+#!/usr/bin/env python3
+"""
+Converte playlist W3U (JSON/Wiseplay) in M3U estesa.
 
-    if not isinstance(data, dict):
-        raise ValueError(
-            f"La W3U non contiene un oggetto JSON: {safe_url(source)}"
-        )
+Supporta:
+- W3U JSON con commenti e virgole finali
+- link W3U e M3U remoti, anche relativi
+- URL con spazi e caratteri speciali
+- retry solo per errori potenzialmente temporanei
+- esclusione dei gruppi configurati in overrides.json
+- personalizzazioni, aggiunte e ordinamento dei canali
 
-    return "json", data
+Uso:
+  python scripts/w3u2m3u.py <input.w3u | URL> <output.m3u>
+      [--overrides overrides.json] [--follow-links]
+"""
 
+import json
+import re
+import sys
+import time
+import socket
+import urllib.request
+import urllib.error
 
-def load(source, base_url=None):
-    """
-    Carica una risorsa locale o remota.
-    Restituisce (tipo, contenuto, URL finale).
-    tipo è 'json' oppure 'm3u'.
-    """
-    if re.match(r"^https?://", str(source), re.IGNORECASE) or base_url:
-        url = normalize_url(source, base_url)
-        last_error = None
+from urllib.parse import (
+    urlsplit, urlunsplit, urljoin, quote, parse_qsl, urlencode
+)
 
-        for attempt in range(MAX_RETRIES):
-            req = urllib.request.Request(
-                url,
-                headers={
-                    "User-Agent": "Mozilla/5.0 (compatible; W3U-to-M3U/1.0)",
-                    "Accept": "application/json, audio/x-mpegurl, "
-                              "application/vnd.apple.mpegurl, text/plain, */*",
-                    "Connection": "close",
-                },
-            )
-
-            try:
-                with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
-                    raw = response.read().decode("utf-8-sig", errors="replace")
-                    final_url = response.geturl()
-
-                kind, content = classify_content(raw, final_url)
-                return kind, content, final_url
-
-            except urllib.error.HTTPError as exc:
-                detail = exc.read(250).decode("utf-8", errors="replace")
-                if exc.code in RETRY_HTTP_STATUS and attempt < MAX_RETRIES - 1:
-                    wait = 2 ** attempt
-                    print(
-                        f"[retry] HTTP {exc.code}; nuovo tentativo tra {wait}s: "
-                        f"{safe_url(url)}",
-                        file=sys.stderr,
-                    )
-                    time.sleep(wait)
-                    continue
-
-                raise RuntimeError(
-                    f"HTTP {exc.code} su {safe_url(url)}; "
-                    f"risposta: {detail[:180]!r}"
-                ) from exc
-
-            except (urllib.error.URLError, socket.gaierror, OSError, TimeoutError) as exc:
-                reason = network_error_reason(exc)
-                last_error = reason
-
-                # Un hostname inesistente/non registrato non migliora riprovando.
-                if isinstance(reason, socket.gaierror):
-                    if getattr(reason, "errno", None) != getattr(socket, "EAI_AGAIN", -3):
-                        raise RuntimeError(
-                            f"Errore DNS permanente per {safe_url(url)}: {reason}"
-                        ) from exc
-
-                if not is_transient_network_error(reason):
-                    raise RuntimeError(
-                        f"Errore di rete non ritentabile per {safe_url(url)}: {reason}"
-                    ) from exc
-
-                if attempt < MAX_RETRIES - 1:
-                    wait = 2 ** attempt
-                    print(
-                        f"[retry] {reason}; nuovo tentativo tra {wait}s: "
-                        f"{safe_url(url)}",
-                        file=sys.stderr,
-                    )
-                    time.sleep(wait)
-                    continue
-
-        raise RuntimeError(
-            f"Download fallito dopo {MAX_RETRIES} tentativi: "
-            f"{safe_url(url)}: {last_error}"
-        )
-
-    with open(source, encoding="utf-8-sig") as file:
-        raw = file.read()
-
-    kind, content = classify_content(raw, source)
-    return kind, content, None
+MAX_DEPTH = 5
+MAX_RETRIES = 3
+TIMEOUT = 30
+RETRY_HTTP_STATUS = {429, 500, 502, 503, 504}
+SENSITIVE_QUERY_KEYS = {
+    "username", "user", "password", "pass", "token",
+    "access_token", "api_key", "apikey"
+}
 
 
-# ---------------------------------------------------------------- lettura M3U remota
+# ---------------------------------------------------------------- URL e diagnostica
 
-def parse_m3u(raw, group, base_url):
-    """Converte le voci di una M3U remota in canali interni."""
-    channels = []
-    current = None
-    pending_referer = ""
-    pending_user_agent = ""
-    pending_group = group
+def normalize_url(url, base_url=None):
+    """Risolve URL relativi e codifica gli spazi senza ricodificare i %."""
+    url = str(url).strip()
+    if base_url:
+        url = urljoin(base_url, url)
 
-    for original_line in raw.splitlines():
-        line = original_line.strip()
-        if not line:
-            continue
-
-        if line.startswith("#EXTINF:"):
-            metadata, separator, display_name = line.partition(",")
-            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', metadata))
-            current = {
-                "name": attrs.get("tvg-name") or display_name.strip() or "Senza nome",
-                "url": "",
-                "group": attrs.get("group-title") or pending_group or group,
-                "logo": attrs.get("tvg-logo", ""),
-                "tvg_id": attrs.get("tvg-id", ""),
-                "referer": "",
-                "user_agent": "",
-            }
-            pending_referer = ""
-            pending_user_agent = ""
-            continue
-
-        if line.startswith("#EXTVLCOPT:"):
-            option = line[len("#EXTVLCOPT:"):]
-            key, _, value = option.partition("=")
-            if key == "http-referrer":
-                pending_referer = value
-            elif key == "http-user-agent":
-                pending_user_agent = value
-            continue
-
-        if line.startswith("#EXTGRP:"):
-            pending_group = line[len("#EXTGRP:"):].strip() or group
-            continue
-
-        if line.startswith("#"):
-            continue
-
-        if current:
-            current["url"] = normalize_url(line, base_url)
-            current["referer"] = pending_referer
-            current["user_agent"] = pending_user_agent
-            channels.append(current)
-            current = None
-            pending_referer = ""
-            pending_user_agent = ""
-
-    return channels
+    parts = urlsplit(url)
+    path = quote(parts.path, safe="/:@%+~!$&'()*,-._;=")
+    query = quote(parts.query, safe="/?:@&=+$,#;%-._~!()*'")
+    return urlunsplit((parts.scheme, parts.netloc, path, query, parts.fragment))
 
 
-# ---------------------------------------------------------------- W3U -> lista canali
+def safe_url(url):
+    """Oscura credenziali e token presenti nella query prima di scrivere nei log."""
+    try:
+        parts = urlsplit(str(url))
+        query = []
+        for key, value in parse_qsl(parts.query, keep_blank_values=True):
+            if key.casefold() in SENSITIVE_QUERY_KEYS:
+                value = "***"
+            query.append((key, value))
+        return urlunsplit((
+            parts.scheme, parts.netloc, parts.path,
+            urlencode(query), parts.fragment
+        ))
+    except Exception:
+        return "<URL non disponibile>"
 
-def is_hidden(group, hidden):
-    group_cf = group.casefold()
-    return any(
-        group_cf == item or group_cf.startswith(item + " / ")
-        for item in hidden
-    )
+
+def is_transient_network_error(exc):
+    """True solo per errori di rete che possono risolversi con un nuovo tentativo."""
+    if isinstance(exc, socket.gaierror):
+        # EAI_NONAME / EAI_NODATA: nome inesistente o senza record.
+        # EAI_AGAIN: errore DNS temporaneo.
+        return getattr(exc, "errno", None) == getattr(socket, "EAI_AGAIN", -3)
+
+    if isinstance(exc, (TimeoutError, ConnectionResetError, ConnectionAbortedError)):
+        return True
+
+    if isinstance(exc, OSError):
+        return exc.errno in {
+            101,  # Network is unreachable
+            103,  # Software caused connection abort
+            104,  # Connection reset by peer
+            110,  # Connection timed out
+            111,  # Connection refused (può essere temporaneo, ma non sempre)
+        }
+
+    return False
 
 
-def walk(node, group, follow, depth, out, hidden=frozenset(), base_url=None):
-    for station in node.get("stations", []) or []:
-        if not station.get("url"):
-            continue
+def network_error_reason(exc):
+    """Estrae la causa reale degli errori urllib."""
+    if isinstance(exc, urllib.error.URLError):
+        return exc.reason
+    return exc
 
-        out.append({
-            "name": str(station.get("name") or "Senza nome").strip(),
-            "url": normalize_url(station["url"], base_url),
-            "group": group,
-            "logo": station.get("image") or "",
-            "tvg_id": station.get("tvg_id") or station.get("tvg-id") or "",
-            "referer": station.get("referer") or "",
-            "user_agent": station.get("userAgent") or station.get("user-agent") or "",
-        })
 
-    for subgroup in node.get("groups", []) or []:
-        group_name = " / ".join(
-            part for part in (
-                group,
-                str(subgroup.get("name") or "").strip()
-            ) if part
-        )
+# ---------------------------------------------------------------- lettura JSON
 
-        if is_hidden(group_name, hidden):
-            continue
+def strip_comments(raw):
+    """Rimuove // e /* */ fuori dalle stringhe JSON."""
+    out, i, n, in_str = [], 0, len(raw), False
+
+    while i < n:
+        c = raw[i]
+        if in_str:
+            out.append(c)
+            if c == "\\" and i + 1 < n:
+                out.append(raw[i + 1])
+                i += 2
+                continue
+            if c == '"':
+                in_str = False
+            i += 1
+        elif c == '"':
+            in_str = True
+            out.append(c)
+            i += 1
+        elif raw.startswith("//", i):
+            j = raw.find("\n", i)
+            i = n if j < 0 else j
+        elif raw.startswith("/*", i):
+            j = raw.find("*/", i + 2)
+            i = n if j < 0 else j + 2
+        else:
+            out.append(c)
