@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Converti
-        run: python scripts/w3u2m3u.py "https://repotlwsgroup.altervista.org/index/upload/z.w3u" z.m3u --overrides overrides.json
+       run: python scripts/w3u2m3u.py "https://repotlwsgroup.altervista.org/index/upload/z.w3u" z.m3u --overrides overrides.json --follow-links
 
       - name: Commit solo se la lista è cambiata
         run: |
