@@ -1,1 +1,34 @@
+{
+  // File di personalizzazione. Le righe che iniziano con // sono commenti.
+  // Tutte le sezioni sono facoltative: cancella quelle che non ti servono.
+  // I nomi da cercare ("match...") sono quelli ORIGINALI della W3U.
 
+  // Guida TV (EPG) in formato XMLTV, se ne hai una
+  "epg_url": "",
+
+  // Regole sui singoli canali, applicate dall'alto in basso.
+  // Condizioni (anche combinate): match (nome esatto), match_contains (contiene),
+  //   match_regex (espressione regolare), match_group (gruppo esatto), match_url (url contiene)
+  // Valori modificabili: name, group, logo, tvg_id, url, referer, user_agent, hide (true = nascondi)
+  "channels": [
+    { "match": "Nome canale di esempio", "name": "Nuovo nome", "group": "Preferiti" },
+    { "match_contains": "esempio-logo", "logo": "https://esempio.it/logo.png" },
+    { "match_regex": "(?i)\\btest\\b", "hide": true }
+  ],
+
+  // Rinomina interi gruppi: "nome attuale": "nome nuovo"
+  "rename_groups": {
+    "Gruppo di esempio": "Gruppo rinominato"
+  },
+
+  // Gruppi da escludere del tutto (nome DOPO l'eventuale rinomina)
+  "hide_groups": [],
+
+  // Ordine dei gruppi nella lista; quelli non elencati vengono dopo
+  "group_order": ["Preferiti"],
+
+  // Canali da aggiungere a mano in fondo
+  "add": [
+    // { "name": "Mio canale", "url": "https://...", "group": "Preferiti", "logo": "" }
+  ]
+}
