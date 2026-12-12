@@ -2,13 +2,15 @@ name: Converti W3U remota in M3U
 
 on:
   schedule:
-    - cron: "*/30 * * * *"      # ogni 30 minuti (GitHub può ritardare di qualche minuto)
+    - cron: "*/30 * * * *"
+
   push:
-    paths:                      # rigenera subito se modifichi personalizzazioni o script
+    paths:
       - "overrides.json"
       - "scripts/w3u2m3u.py"
       - ".github/workflows/w3u-to-m3u.yml"
-  workflow_dispatch:            # avvio manuale dal tab Actions
+
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -20,22 +22,39 @@ concurrency:
 jobs:
   convert:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Converti
-        run: python scripts/w3u2m3u.py "https://repotlwsgroup.altervista.org/index/upload/z.w3u" z.m3u --overrides overrides.json --follow-links
+        run: |
+          python scripts/w3u2m3u.py \
+            "https://repotlwsgroup.altervista.org/index/upload/z.w3u" \
+            z.m3u \
+            --overrides overrides.json \
+            --follow-links
 
       - name: Commit solo se la lista è cambiata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add z.m3u
-          git diff --cached --quiet && echo "Nessuna modifica" && exit 0
+
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica"
+            exit 0
+          fi
+
           git commit -m "Aggiorna z.m3u"
-          git pull --rebase
-          git push
+
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+
+          git push origin "HEAD:${GITHUB_REF_NAME}"
