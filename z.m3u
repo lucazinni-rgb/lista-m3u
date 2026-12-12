@@ -5959,28 +5959,6 @@ http://sportsonliinne.click/channels/pt/sporttv2.php
 http://sportsonliinne.click/channels/hd/hd5.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/default.png" group-title="SABATO",03:00 UFC 335: Charles Oliveira vs Diego Lopes
 http://sportsonliinne.click/channels/pt/sporttv1.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:30 2. Bundesliga: Dynamo Dresden vs Energie Cottbus [Alemania]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney21
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:30 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Jan Kumstat [Tenis]",ESPN4
-https://la18tv.su/vivo/canal.php?stream=espn4
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:30 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Jan Kumstat [Tenis]",ESPN4 Movil
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn4tv.html
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:30 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Jan Kumstat [Tenis]",ESPN2 MX
-https://la18tv.su/vivo/canal.php?stream=espn2mx
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Angers vs Strasbourg [Francia]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney22
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Brest vs Estac Troyes [Francia]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney23
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Le Havre vs Le Mans [Francia]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney25
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Nice vs Lens [Francia]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney26
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Nice vs Lens [Francia]",BeIN Sports Ñ
-https://la18tv.su/vivo/canal.php?stream=beinsportes
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Como vs Bologna [Italia]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney24
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Como vs Bologna [Italia]",Telemundo
-https://la18tv.su/vivo/canal.php?stream=telemundo
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",ESPN2
 https://la18tv.su/vivo/canal.php?stream=espn2
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",Disney+
@@ -6069,6 +6047,10 @@ https://la18tv.su/vivo/canales.php?stream=nba08
 https://la18tv.su/vivo/canal.php?stream=disney42
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 04:00 NHL: Seattle Kraken vs Nashville Predators [NHL]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney41
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 04:30 UFC 335: Oliveira vs. Lopes: Diego Lopes vs Charles Oliveira [UFC]",Paramount 01
+https://la18tv.su/vivo/canal.php?stream=paramount1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 04:30 UFC 335: Oliveira vs. Lopes: Diego Lopes vs Charles Oliveira [UFC]",Paramount 02
+https://la18tv.su/vivo/canal.php?stream=paramount2
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 16:00 Romania. Liga 1 Sepsi OSK vs Corvinul",digi1_romania
 https://livetvsx.live/go/digi1_romania.php
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 17:00 Bulgaria. First League Ludogorets vs Cherno More",diemasport1_bulgaria
