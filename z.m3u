@@ -5959,30 +5959,10 @@ http://sportsonliinne.click/channels/pt/sporttv2.php
 http://sportsonliinne.click/channels/hd/hd5.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/default.png" group-title="SABATO",03:00 UFC 335: Charles Oliveira vs Diego Lopes
 http://sportsonliinne.click/channels/pt/sporttv1.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",ESPN2
-https://la18tv.su/vivo/canal.php?stream=espn2
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney27
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",ESPN2 Movil
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Betis vs Racing Santander [España]",ESPN Deportes
-https://la18tv.su/vivo/canal.php?stream=espndeportes
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 Segunda División: Las Palmas vs Celta de Vigo II [España]",LaLiga TV Hypermotion
-https://la18tv.su/vivo/canal.php?stream=hypermotion1
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 Eredivisie: PEC Zwolle vs Excelsior [Paises Bajos]",ESPN1 NL
-https://la18tv.su/vivo/canales.php?stream=espn1_nl
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 NHL: Minnesota Wild vs Winnipeg Jets [NHL]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney33
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 NHL: Tampa Bay Lightning vs Pittsburgh Penguins [NHL]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney32
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: GIL Vicente vs Sporting de Lisboa [Portugal]",Dsports AR
-https://la18tv.su/vivo/canales.php?stream=dsportsar
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: GIL Vicente vs Sporting de Lisboa [Portugal]",Dsports | OP2
-https://la18tv.su/vivo/canal.php?stream=dsports_op2
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: GIL Vicente vs Sporting de Lisboa [Portugal]",Dsports Movil
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: GIL Vicente vs Sporting de Lisboa [Portugal]",Dsports
-https://la18tv.su/vivo/canal.php?stream=dsports
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga Profesional Argentina: Rosario Central vs River Plate [Argentina]",ESPN
 https://la18tv.su/vivo/canal.php?stream=espn
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga Profesional Argentina: Rosario Central vs River Plate [Argentina]",Disney+
@@ -5997,6 +5977,10 @@ https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnpremi
 https://la18tv.su/vivo/canal.php?stream=foxdeportes
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga Profesional Argentina: Rosario Central vs River Plate [Argentina]",FOX Deportes | Móvil
 https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga Profesional Argentina: Rosario Central vs River Plate [Argentina]",TNT Sports Premium
+https://la18tv.su/vivo/canal.php?stream=tntsports
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga Profesional Argentina: Rosario Central vs River Plate [Argentina]",TNT Sports Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/tntsports2.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 NBA: Memphis Grizzlies vs Milwaukee Bucks [NBA]",NBA 01
 https://la18tv.su/vivo/canal.php?stream=nba01
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 NBA: Memphis Grizzlies vs Milwaukee Bucks [NBA]",ESPN MX
