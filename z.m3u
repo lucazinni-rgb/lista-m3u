@@ -5971,60 +5971,606 @@ http://sportsonliinne.click/channels/hd/hd1.php
 http://sportsonliinne.click/channels/pt/eleven1.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/araboinglesespagna.png" group-title="DOMENICA",03:07 Guadalajara vs Cruz Azul
 http://sportsonliinne.click/channels/hd/hd11.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 16:00 Romania. Liga 1 Sepsi OSK vs Corvinul",digi1_romania
-https://livetvsx.live/go/digi1_romania.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 17:00 Bulgaria. First League Ludogorets vs Cherno More",diemasport1_bulgaria
-https://livetvsx.live/go/diemasport1_bulgaria.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 18:00 Greece. Super League Panetolikos vs Atromitos",ote1_greece
-https://livetvsx.live/go/ote1_greece.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 18:00 Croatia. HNL Rijeka vs Lokomotiva Zagreb",maxsport1_croatia
-https://livetvsx.live/go/maxsport1_croatia.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 18:00 Croatia. HNL Rijeka vs Lokomotiva Zagreb",ch1_croatia
-https://livetvsx.live/go/ch1_croatia.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 18:00 Turkey. Super League Kasimpasa vs Gvsztepe",ligtv1_turkey
-https://livetvsx.live/go/ligtv1_turkey.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 19:00 Romania. Liga 1 Dinamo Bucharest vs O?elul Gala?i",digi1_romania
-https://livetvsx.live/go/digi1_romania.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Altro / 20:30 FA Cup Guiseley vs Notts County",bt1_english
-https://livetvsx.live/go/bt1_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Superliga / 17:00 Serbia. SuperLiga OFK Belgrade vs Cukaricki",arenapre1_serbia
-https://livetvsx.live/go/arenapre1_serbia.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Superliga / 19:00 Denmark. Superliga Viborg vs Svsnderjyske",tv2sport_denmark
-https://livetvsx.live/go/tv2sport_denmark.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Serie A / 18:30 Italy. Serie A Venezia vs Sassuolo",dazn1_italy
-https://livetvsx.live/go/dazn1_italy.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Serie A / 18:30 Italy. Serie A Venezia vs Sassuolo",superfootball_english
-https://livetvsx.live/go/superfootball_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Serie A / 20:45 Italy. Serie A Fiorentina vs Cagliari",skycalcio_italy
-https://livetvsx.live/go/skycalcio_italy.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Serie A / 20:45 Italy. Serie A Fiorentina vs Cagliari",superfootball_english
-https://livetvsx.live/go/superfootball_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / NHL / 19:00 NHL NY Islanders vs Colorado",nhl1_english
-https://livetvsx.live/go/nhl1_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Ekstraklasa / 19:00 Poland. Ekstraklasa Wisla Plock vs Slask Wroclaw",canalsport_poland
-https://livetvsx.live/go/canalsport_poland.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / La Liga / 21:00 Spain. LaLiga Sevilla vs Mvslaga",beinlaliga_spain
-https://livetvsx.live/go/beinlaliga_spain.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / La Liga / 21:00 Spain. LaLiga Sevilla vs Mvslaga",superlaliga_english
-https://livetvsx.live/go/superlaliga_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Lun 07/12/26 / Primeira Liga / 21:15 Portugal. Primeira Liga Alverca vs Moreirense",sporttv1_portugal
-https://livetvsx.live/go/sporttv1_portugal.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NHL / 01:00 NHL Rangers vs New Jersey",nhl1_english
-https://livetvsx.live/go/nhl1_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NHL / 01:00 NHL Tampa Bay vs Columbus",nhl2_english
-https://livetvsx.live/go/nhl2_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NHL / 03:00 NHL Vancouver vs Washington",nhl1_english
-https://livetvsx.live/go/nhl1_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NBA / 01:00 NBA Indiana vs Miami",nba1_english
-https://livetvsx.live/go/nba1_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NBA / 01:30 NBA Toronto vs Charlotte",nba2_english
-https://livetvsx.live/go/nba2_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NBA / 02:00 NBA Chicago vs Brooklyn Nets",nba3_english
-https://livetvsx.live/go/nba3_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NBA / 02:00 NBA New Orleans vs Golden State",nba4_english
-https://livetvsx.live/go/nba4_english.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / Mar 08/12/26 / NFL / 02:15 USA. NFL Seattle Seahawks vs Dallas Cowboys",nfl1_english
-https://livetvsx.live/go/nfl1_english.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:15 Eredivisie: PSV Eindhoven vs Telstar [Paises Bajos]",ESPN3
+https://la18tv.su/vivo/canal.php?stream=espn3
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:15 Eredivisie: PSV Eindhoven vs Telstar [Paises Bajos]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:15 Eredivisie: PSV Eindhoven vs Telstar [Paises Bajos]",ESPN3 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:15 Eredivisie: PSV Eindhoven vs Telstar [Paises Bajos]",ESPN1 NL
+https://la18tv.su/vivo/canales.php?stream=espn1_nl
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:15 Eredivisie: PSV Eindhoven vs Telstar [Paises Bajos]",ESPN2 MX
+https://la18tv.su/vivo/canal.php?stream=espn2mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",ESPN
+https://la18tv.su/vivo/canal.php?stream=espn
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",ESPN Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",ESPN MX
+https://la18tv.su/vivo/canal.php?stream=espnmx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",Telemundo
+https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 12:30 Serie A: Lazio vs Roma [Italia]",TNT 3 UK
+https://fubolazo.com/drm/tntsports3uk.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 2. Bundesliga: Bochum vs Heidenheim [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney4
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 2. Bundesliga: Bochum vs Heidenheim [Alemania]",Fox Sports 2
+https://la18tv.su/vivo/canal.php?stream=foxsports2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 2. Bundesliga: SpVgg Greuther Fürth vs Wolfsburgo [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney3
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 2. Bundesliga: SpVgg Greuther Fürth vs Wolfsburgo [Alemania]",Fox Sports
+https://la18tv.su/vivo/canal.php?stream=foxsports
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 2. Bundesliga: VfL Osnabrück vs St. Pauli [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney5
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 World Cup - U17: Senegal Sub-17 vs Francia Sub-17 [Copa mundial sub20 fifa]",Fox Sports 2 USA
+https://la18tv.su/vivo/canal.php?stream=foxsports2_usa
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 13:30 World Cup - U17: Senegal Sub-17 vs Francia Sub-17 [Copa mundial sub20 fifa]",Sportv 2
+https://la18tv.su/vivo/canal.php?stream=sportv2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 LaLiga: Atlético de Madrid vs Valencia [España]",Dsports AR
+https://la18tv.su/vivo/canales.php?stream=dsportsar
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 LaLiga: Atlético de Madrid vs Valencia [España]",Dsports | OP2
+https://la18tv.su/vivo/canal.php?stream=dsports_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 LaLiga: Atlético de Madrid vs Valencia [España]",Dsports Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 LaLiga: Atlético de Madrid vs Valencia [España]",Dsports
+https://la18tv.su/vivo/canal.php?stream=dsports
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 LaLiga: Atlético de Madrid vs Valencia [España]",ESPN Deportes
+https://la18tv.su/vivo/canal.php?stream=espndeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:00 Segunda División: Eibar vs Sporting Gijon [España]",LaLiga TV Hypermotion
+https://la18tv.su/vivo/canal.php?stream=hypermotion1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Groningen vs Feyenoord [Paises Bajos]",ESPN3
+https://la18tv.su/vivo/canal.php?stream=espn3
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Groningen vs Feyenoord [Paises Bajos]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney6
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Groningen vs Feyenoord [Paises Bajos]",ESPN3 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Groningen vs Feyenoord [Paises Bajos]",ESPN2 MX
+https://la18tv.su/vivo/canal.php?stream=espn2mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Groningen vs Feyenoord [Paises Bajos]",ESPN2 NL
+https://la18tv.su/vivo/canales.php?stream=espn2_nl
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 14:30 Eredivisie: Willem II vs ADO Den Haag [Paises Bajos]",ESPN1 NL
+https://la18tv.su/vivo/canales.php?stream=espn1_nl
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Ligue 1: Lorient vs Lille [Francia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney10
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Ligue 1: Lorient vs Lille [Francia]",BeIN Sports Ñ
+https://la18tv.su/vivo/canal.php?stream=beinsportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Premier League: Arsenal vs Bournemouth [Inglaterra]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney7
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Premier League: Brighton vs Everton [Inglaterra]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney8
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Premier League: Sunderland vs Nottingham Forest [Inglaterra]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney11
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Serie A: Inter de Milán vs Torino [Italia]",ESPN2
+https://la18tv.su/vivo/canal.php?stream=espn2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Serie A: Inter de Milán vs Torino [Italia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney9
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Serie A: Inter de Milán vs Torino [Italia]",ESPN2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Serie A: Inter de Milán vs Torino [Italia]",ESPN MX
+https://la18tv.su/vivo/canal.php?stream=espnmx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:00 Serie A: Inter de Milán vs Torino [Italia]",Telemundo
+https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:30 Bundesliga: Mainz 05 vs Friburgo [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney12
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 15:30 Bundesliga: Mainz 05 vs Friburgo [Alemania]",Universo
+https://la18tv.su/vivo/canal.php?stream=universo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:00 Super League 1: Atromitos vs Olympiacos [Grecia]",Claro Sports HD
+https://fubolazo.com/drm/clarosports1.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:15 LaLiga: Deportivo La Coruna vs Athletic Club [España]",ESPN4
+https://la18tv.su/vivo/canal.php?stream=espn4
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:15 LaLiga: Deportivo La Coruna vs Athletic Club [España]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney13
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:15 LaLiga: Deportivo La Coruna vs Athletic Club [España]",ESPN4 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn4tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:15 LaLiga: Deportivo La Coruna vs Athletic Club [España]",ESPN Deportes
+https://la18tv.su/vivo/canal.php?stream=espndeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:15 Segunda División: Granada CF vs Girona [España]",LaLiga TV Hypermotion
+https://la18tv.su/vivo/canal.php?stream=hypermotion1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 16:45 Eredivisie: AZ Alkmaar vs NEC Nijmegen [Paises Bajos]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney15
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",Dsports 2
+https://la18tv.su/vivo/canal.php?stream=dsports2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",Dsports 2 | OP2
+https://la18tv.su/vivo/canal.php?stream=dsports2_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",Dsports 2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsports2.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",FOX Sports 1 USA
+https://la18tv.su/vivo/canal.php?stream=foxsports1_usa
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",Sportv 2
+https://la18tv.su/vivo/canal.php?stream=sportv2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 World Cup - U17: España Sub-17 vs Italia Sub-17 [Copa mundial sub20 fifa]",TUDN MX
+https://la18tv.su/vivo/canal.php?stream=tudn_mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Martin Landaluce [Tenis]",ESPN2
+https://la18tv.su/vivo/canal.php?stream=espn2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Martin Landaluce [Tenis]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney17
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Martin Landaluce [Tenis]",ESPN2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Next Gen ATP Finals - Men's Singles: Darwin Blanch vs Martin Landaluce [Tenis]",ESPN2 MX
+https://la18tv.su/vivo/canal.php?stream=espn2mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Süper Lig: Fenerbahçe vs Trabzonspor [Turquía]",ESPN7
+https://la18tv.su/vivo/canal.php?stream=espn7
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Süper Lig: Fenerbahçe vs Trabzonspor [Turquía]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney16
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Süper Lig: Fenerbahçe vs Trabzonspor [Turquía]",ESPN7 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Süper Lig: Fenerbahçe vs Trabzonspor [Turquía]",ESPN4 MX
+https://la18tv.su/vivo/canal.php?stream=espn4mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:00 Süper Lig: Fenerbahçe vs Trabzonspor [Turquía]",Fox Sports 2
+https://la18tv.su/vivo/canal.php?stream=foxsports2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:15 Ligue 1: Rennes vs Monaco [Francia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney18
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:15 Ligue 1: Rennes vs Monaco [Francia]",BeIN Sports Ñ
+https://la18tv.su/vivo/canal.php?stream=beinsportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Bundesliga: Hoffenheim vs Bayern Múnich [Alemania]",ESPN
+https://la18tv.su/vivo/canal.php?stream=espn
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Bundesliga: Hoffenheim vs Bayern Múnich [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney20
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Bundesliga: Hoffenheim vs Bayern Múnich [Alemania]",ESPN Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Bundesliga: Hoffenheim vs Bayern Múnich [Alemania]",SporTV
+https://la18tv.su/vivo/canal.php?stream=sportv
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Bundesliga: Hoffenheim vs Bayern Múnich [Alemania]",Telemundo
+https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Premier League: Coventry vs Aston Villa [Inglaterra]",ESPN5
+https://la18tv.su/vivo/canal.php?stream=espn5
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Premier League: Coventry vs Aston Villa [Inglaterra]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney19
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Premier League: Coventry vs Aston Villa [Inglaterra]",ESPN5 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 17:30 Premier League: Coventry vs Aston Villa [Inglaterra]",Universo
+https://la18tv.su/vivo/canal.php?stream=universo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:00 Primera División: CS Cartagines vs Sporting San Jose [Costa Rica]",FUTV
+https://la18tv.su/vivo/canal.php?stream=futv
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:00 Serie A: Parma vs Fiorentina [Italia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney21
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 LaLiga: Real Sociedad vs Getafe [España]",Dsports AR
+https://la18tv.su/vivo/canales.php?stream=dsportsar
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 LaLiga: Real Sociedad vs Getafe [España]",Dsports | OP2
+https://la18tv.su/vivo/canal.php?stream=dsports_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 LaLiga: Real Sociedad vs Getafe [España]",Dsports Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 LaLiga: Real Sociedad vs Getafe [España]",Dsports
+https://la18tv.su/vivo/canal.php?stream=dsports
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 LaLiga: Real Sociedad vs Getafe [España]",ESPN Deportes
+https://la18tv.su/vivo/canal.php?stream=espndeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 Segunda División: Cordoba vs Castellón [España]",LaLiga TV Hypermotion
+https://la18tv.su/vivo/canal.php?stream=hypermotion1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 18:30 Segunda División: Mallorca vs Burgos [España]",LaLiga TV Hypermotion 2
+https://la18tv.su/vivo/canal.php?stream=hypermotion2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Carolina Panthers vs New Orleans Saints [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney39
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",ESPN7
+https://la18tv.su/vivo/canal.php?stream=espn7
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney23
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",ESPN7 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",ESPN5
+https://la18tv.su/vivo/canal.php?stream=espn5
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney26
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",ESPN5 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NHL: Carolina Hurricanes vs Boston Bruins [NHL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney39
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:30 Bundesliga: Werder Bremen vs Bayer Leverkusen [Alemania]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney25
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Premier League: Crystal Palace vs Manchester United [Inglaterra]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney27
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Premier League: Crystal Palace vs Manchester United [Inglaterra]",TNT 1 UK
+https://fubolazo.com/drm/tntsports1uk.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney28
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",ESPN1 NL
+https://la18tv.su/vivo/canales.php?stream=espn1_nl
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",ESPN4 MX
+https://la18tv.su/vivo/canal.php?stream=espn4mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",ESPN2
+https://la18tv.su/vivo/canal.php?stream=espn2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney29
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",ESPN2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",BeIN Sports Ñ
+https://la18tv.su/vivo/canal.php?stream=beinsportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Nápoles vs Milan [Italia]",ESPN
+https://la18tv.su/vivo/canal.php?stream=espn
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Nápoles vs Milan [Italia]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney30
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Nápoles vs Milan [Italia]",ESPN Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Nápoles vs Milan [Italia]",ESPN2 MX
+https://la18tv.su/vivo/canal.php?stream=espn2mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Nápoles vs Milan [Italia]",TNT 2 UK
+https://fubolazo.com/drm/tntsports2uk.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",Dsports HD
+https://fubolazo.com/drm/dsportshd.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",Dsports AR
+https://la18tv.su/vivo/canales.php?stream=dsportsar
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",Dsports | OP2
+https://la18tv.su/vivo/canal.php?stream=dsports_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",Dsports Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",Dsports
+https://la18tv.su/vivo/canal.php?stream=dsports
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 LaLiga: Real Madrid vs Osasuna [España]",ESPN Deportes
+https://la18tv.su/vivo/canal.php?stream=espndeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 Segunda División: Real Valladolid vs Tenerife [España]",LaLiga TV Hypermotion
+https://la18tv.su/vivo/canal.php?stream=hypermotion1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 NBA: Brooklyn Nets vs Boston Celtics [NBA]",NBA 01
+https://la18tv.su/vivo/canal.php?stream=nba01
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 Segunda División: Deportiva Agropecuaria vs Carlos A. Mannucci [Perú]",Bicolor PREMIUM
+https://la18tv.su/vivo/canal.php?stream=bicolortv
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney32
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 NBA: Oklahoma City Thunder vs Toronto Raptors [NBA]",NBA 02
+https://la18tv.su/vivo/canal.php?stream=nba02
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: Oporto vs Estrela [Portugal]",Dsports 2
+https://la18tv.su/vivo/canal.php?stream=dsports2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: Oporto vs Estrela [Portugal]",Dsports 2 | OP2
+https://la18tv.su/vivo/canal.php?stream=dsports2_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: Oporto vs Estrela [Portugal]",Dsports 2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsports2.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: Oporto vs Estrela [Portugal]",Claro Sports HD
+https://fubolazo.com/drm/clarosports1.php
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:05 NFL: Las Vegas Raiders vs Los Angeles Chargers [NFL]",ESPN7
+https://la18tv.su/vivo/canal.php?stream=espn7
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:05 NFL: Las Vegas Raiders vs Los Angeles Chargers [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney33
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:05 NFL: Las Vegas Raiders vs Los Angeles Chargers [NFL]",ESPN7 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:25 NFL: San Francisco 49ers vs Los Angeles Rams [NFL]",ESPN5
+https://la18tv.su/vivo/canal.php?stream=espn5
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:25 NFL: San Francisco 49ers vs Los Angeles Rams [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney34
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:25 NFL: San Francisco 49ers vs Los Angeles Rams [NFL]",ESPN5 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:25 NFL: Seattle Seahawks vs New York Giants [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney40
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 NBA: Indiana Pacers vs Detroit Pistons [NBA]",NBA 03
+https://la18tv.su/vivo/canal.php?stream=nba03
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga 1: Alianza Lima vs Universitario [Perú]",Liga1max
+https://la18tv.su/vivo/canal.php?stream=liga1max
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga 1: Alianza Lima vs Universitario [Perú]",Liga1max Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/liga1maxtv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 23:00 Liga 1: Alianza Lima vs Universitario [Perú]",Liga1max OP2
+https://la18tv.su/vivo/canal.php?stream=liga1max_op2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:00 NBA: Chicago Bulls vs Houston Rockets [NBA]",NBA 04
+https://la18tv.su/vivo/canal.php?stream=nba04
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:00 NBA: Chicago Bulls vs Houston Rockets [NBA]",ESPN4 MX
+https://la18tv.su/vivo/canal.php?stream=espn4mx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:00 NHL: New York Rangers vs Columbus Blue Jackets [NHL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney40
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Primera B: San Luis vs Antofagasta [Chile]",TNT Sports Premiun CL
+https://la18tv.su/vivo/canal.php?stream=tntsportschile
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Primera B: San Luis vs Antofagasta [Chile]",TNT Sports Premium CL Movil
+https://www.tarjetarojita.xyz/sw3.html?get=https://www.tarjetarojita.xyz/repro/tntchile.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",Win Sports +
+https://la18tv.su/vivo/canal.php?stream=winsportsplus
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",Win Sports + | opc3
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/winplus.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",FOX Deportes
+https://la18tv.su/vivo/canal.php?stream=foxdeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",FOX Deportes | Móvil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 01:00 NBA: San Antonio Spurs vs LA Clippers [NBA]",NBA 05
+https://la18tv.su/vivo/canal.php?stream=nba05
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 01:00 NHL: Toronto Maple Leafs vs Anaheim Ducks [NHL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney36
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 02:00 NHL: St. Louis Blues vs Tampa Bay Lightning [NHL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney37
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 02:20 NFL: Green Bay Packers vs Buffalo Bills [NFL]",ESPN2
+https://la18tv.su/vivo/canal.php?stream=espn2
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 02:20 NFL: Green Bay Packers vs Buffalo Bills [NFL]",Disney+
+https://la18tv.su/vivo/canal.php?stream=disney38
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 02:20 NFL: Green Bay Packers vs Buffalo Bills [NFL]",ESPN2 Movil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 02:20 NFL: Green Bay Packers vs Buffalo Bills [NFL]",ESPN MX
+https://la18tv.su/vivo/canal.php?stream=espnmx
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:00 NBA: Sacramento Kings vs New Orleans Pelicans [NBA]",NBA 06
+https://la18tv.su/vivo/canales.php?stream=nba06
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",FOX Deportes
+https://la18tv.su/vivo/canal.php?stream=foxdeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",Telemundo
+https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",FOX Deportes | Móvil
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html
+#EXTINF:-1 tvg-id="293074" group-title="DAZN",DAZN 1 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293074.m3u8
+#EXTINF:-1 tvg-id="293075" group-title="DAZN",DAZN 1 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293075.m3u8
+#EXTINF:-1 tvg-id="293076" group-title="DAZN",DAZN 1 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293076.m3u8
+#EXTINF:-1 tvg-id="293077" group-title="DAZN - Fonte 2",DAZN 2 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293077.m3u8
+#EXTINF:-1 tvg-id="293078" group-title="DAZN - Fonte 2",DAZN 2 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293078.m3u8
+#EXTINF:-1 tvg-id="293079" group-title="DAZN - Fonte 2",DAZN 2 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293079.m3u8
+#EXTINF:-1 tvg-id="293080" group-title="DAZN - Fonte 2",DAZN 3 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293080.m3u8
+#EXTINF:-1 tvg-id="293081" group-title="DAZN - Fonte 2",DAZN 3 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293081.m3u8
+#EXTINF:-1 tvg-id="293082" group-title="DAZN - Fonte 2",DAZN 4 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293082.m3u8
+#EXTINF:-1 tvg-id="293083" group-title="DAZN - Fonte 2",DAZN 4 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293083.m3u8
+#EXTINF:-1 tvg-id="293084" group-title="DAZN - Fonte 2",DAZN 4 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293084.m3u8
+#EXTINF:-1 tvg-id="293085" group-title="DAZN - Fonte 2",DAZN 5 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293085.m3u8
+#EXTINF:-1 tvg-id="293086" group-title="DAZN - Fonte 2",DAZN 5 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293086.m3u8
+#EXTINF:-1 tvg-id="293087" group-title="DAZN - Fonte 2",DAZN 6 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293087.m3u8
+#EXTINF:-1 tvg-id="293088" group-title="DAZN - Fonte 2",DAZN 6 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293088.m3u8
+#EXTINF:-1 tvg-id="293089" group-title="DAZN - Fonte 2",DAZN 6 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293089.m3u8
+#EXTINF:-1 tvg-id="293090" group-title="DAZN - Fonte 2",DAZN 7 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293090.m3u8
+#EXTINF:-1 tvg-id="293091" group-title="DAZN - Fonte 2",DAZN 7 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293091.m3u8
+#EXTINF:-1 tvg-id="293092" group-title="DAZN - Fonte 2",DAZN 7 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293092.m3u8
+#EXTINF:-1 tvg-id="293093" group-title="DAZN - Fonte 2",DAZN 8 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293093.m3u8
+#EXTINF:-1 tvg-id="293094" group-title="DAZN - Fonte 2",DAZN 8 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293094.m3u8
+#EXTINF:-1 tvg-id="293095" group-title="DAZN - Fonte 2",DAZN 8 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293095.m3u8
+#EXTINF:-1 tvg-id="293096" group-title="DAZN - Fonte 2",DAZN 9 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293096.m3u8
+#EXTINF:-1 tvg-id="293097" group-title="DAZN - Fonte 2",DAZN 9 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293097.m3u8
+#EXTINF:-1 tvg-id="293098" group-title="DAZN - Fonte 2",DAZN 9 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293098.m3u8
+#EXTINF:-1 tvg-id="293099" group-title="DAZN - Fonte 2",DAZN 10 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293099.m3u8
+#EXTINF:-1 tvg-id="293100" group-title="DAZN - Fonte 2",DAZN 10 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293100.m3u8
+#EXTINF:-1 tvg-id="273805" group-title="DAZN",Unbeaten FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273805.m3u8
+#EXTINF:-1 tvg-id="273806" group-title="DAZN",Unbeaten HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273806.m3u8
+#EXTINF:-1 tvg-id="273807" group-title="DAZN",Unbeaten SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273807.m3u8
+#EXTINF:-1 tvg-id="273808" group-title="DAZN",Matchroom Boxing FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273808.m3u8
+#EXTINF:-1 tvg-id="273809" group-title="DAZN",Matchroom Boxing HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273809.m3u8
+#EXTINF:-1 tvg-id="273810" group-title="DAZN",Matchroom Boxing SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273810.m3u8
+#EXTINF:-1 tvg-id="273811" group-title="DAZN",Milan TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273811.m3u8
+#EXTINF:-1 tvg-id="273812" group-title="DAZN",Milan TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273812.m3u8
+#EXTINF:-1 tvg-id="273813" group-title="DAZN",Milan TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273813.m3u8
+#EXTINF:-1 tvg-id="273814" group-title="DAZN",Motorvision TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273814.m3u8
+#EXTINF:-1 tvg-id="273815" group-title="DAZN",Motorvision TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273815.m3u8
+#EXTINF:-1 tvg-id="273816" group-title="DAZN",Motorvision TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273816.m3u8
+#EXTINF:-1 tvg-id="273817" group-title="DAZN",PDC Darts FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273817.m3u8
+#EXTINF:-1 tvg-id="273818" group-title="DAZN",PDC Darts HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273818.m3u8
+#EXTINF:-1 tvg-id="273819" group-title="DAZN",PDC Darts SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273819.m3u8
+#EXTINF:-1 tvg-id="273820" group-title="DAZN",PLL Network FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273820.m3u8
+#EXTINF:-1 tvg-id="273821" group-title="DAZN",PLL Network HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273821.m3u8
+#EXTINF:-1 tvg-id="273822" group-title="DAZN",PLL Network SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273822.m3u8
+#EXTINF:-1 tvg-id="273823" group-title="DAZN",PowerSports World FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273823.m3u8
+#EXTINF:-1 tvg-id="273824" group-title="DAZN",PowerSports World HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273824.m3u8
+#EXTINF:-1 tvg-id="273825" group-title="DAZN",PowerSports World SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273825.m3u8
+#EXTINF:-1 tvg-id="273826" group-title="DAZN",Radio TV Serie A FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273826.m3u8
+#EXTINF:-1 tvg-id="273827" group-title="DAZN",Radio TV Serie A HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273827.m3u8
+#EXTINF:-1 tvg-id="273828" group-title="DAZN",Radio TV Serie A SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273828.m3u8
+#EXTINF:-1 tvg-id="273829" group-title="DAZN",Red Bull TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273829.m3u8
+#EXTINF:-1 tvg-id="273830" group-title="DAZN",Red Bull TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273830.m3u8
+#EXTINF:-1 tvg-id="273831" group-title="DAZN",Red Bull TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273831.m3u8
+#EXTINF:-1 tvg-id="273832" group-title="DAZN",Inter TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273832.m3u8
+#EXTINF:-1 tvg-id="273833" group-title="DAZN",Inter TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273833.m3u8
+#EXTINF:-1 tvg-id="273834" group-title="DAZN",Inter TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273834.m3u8
+#EXTINF:-1 tvg-id="273835" group-title="DAZN",ACL Cornhole TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273835.m3u8
+#EXTINF:-1 tvg-id="273836" group-title="DAZN",ACL Cornhole TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273836.m3u8
+#EXTINF:-1 tvg-id="273837" group-title="DAZN",ACL Cornhole TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273837.m3u8
+#EXTINF:-1 tvg-id="273838" group-title="DAZN",Billiard TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273838.m3u8
+#EXTINF:-1 tvg-id="273839" group-title="DAZN",Billiard TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273839.m3u8
+#EXTINF:-1 tvg-id="273840" group-title="DAZN",Billiard TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273840.m3u8
+#EXTINF:-1 tvg-id="273841" group-title="DAZN",Boxing TV FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273841.m3u8
+#EXTINF:-1 tvg-id="273842" group-title="DAZN",Boxing TV HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273842.m3u8
+#EXTINF:-1 tvg-id="273843" group-title="DAZN",Boxing TV SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273843.m3u8
+#EXTINF:-1 tvg-id="273844" group-title="DAZN",Eurosport 1 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273844.m3u8
+#EXTINF:-1 tvg-id="273845" group-title="DAZN",Eurosport 1 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273845.m3u8
+#EXTINF:-1 tvg-id="273846" group-title="DAZN",Eurosport 1 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273846.m3u8
+#EXTINF:-1 tvg-id="273847" group-title="DAZN",Eurosport 2 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273847.m3u8
+#EXTINF:-1 tvg-id="273848" group-title="DAZN",Eurosport 2 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273848.m3u8
+#EXTINF:-1 tvg-id="273849" group-title="DAZN",Eurosport 2 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273849.m3u8
+#EXTINF:-1 tvg-id="273850" group-title="DAZN",Events 1 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273850.m3u8
+#EXTINF:-1 tvg-id="273851" group-title="DAZN",Events 1 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273851.m3u8
+#EXTINF:-1 tvg-id="273852" group-title="DAZN",Events 1 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273852.m3u8
+#EXTINF:-1 tvg-id="273853" group-title="DAZN",Events 10 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273853.m3u8
+#EXTINF:-1 tvg-id="273854" group-title="DAZN",Events 10 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273854.m3u8
+#EXTINF:-1 tvg-id="273855" group-title="DAZN",Events 10 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273855.m3u8
+#EXTINF:-1 tvg-id="273856" group-title="DAZN",Events 11 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273856.m3u8
+#EXTINF:-1 tvg-id="273857" group-title="DAZN",Events 11 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273857.m3u8
+#EXTINF:-1 tvg-id="273858" group-title="DAZN",Events 11 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273858.m3u8
+#EXTINF:-1 tvg-id="273859" group-title="DAZN",Events 12 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273859.m3u8
+#EXTINF:-1 tvg-id="273860" group-title="DAZN",Events 12 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273860.m3u8
+#EXTINF:-1 tvg-id="273861" group-title="DAZN",Events 12 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273861.m3u8
+#EXTINF:-1 tvg-id="273862" group-title="DAZN",Events 13 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273862.m3u8
+#EXTINF:-1 tvg-id="273863" group-title="DAZN",Events 13 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273863.m3u8
+#EXTINF:-1 tvg-id="273864" group-title="DAZN",Events 13 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273864.m3u8
+#EXTINF:-1 tvg-id="273865" group-title="DAZN",Events 14 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273865.m3u8
+#EXTINF:-1 tvg-id="273866" group-title="DAZN",Events 14 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273866.m3u8
+#EXTINF:-1 tvg-id="273867" group-title="DAZN",Events 14 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273867.m3u8
+#EXTINF:-1 tvg-id="273868" group-title="DAZN",Events 15 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273868.m3u8
+#EXTINF:-1 tvg-id="273869" group-title="DAZN",Events 15 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273869.m3u8
+#EXTINF:-1 tvg-id="273870" group-title="DAZN",Events 15 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273870.m3u8
+#EXTINF:-1 tvg-id="273871" group-title="DAZN",Events 16 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273871.m3u8
+#EXTINF:-1 tvg-id="273872" group-title="DAZN",Events 16 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273872.m3u8
+#EXTINF:-1 tvg-id="273873" group-title="DAZN",Events 16 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273873.m3u8
+#EXTINF:-1 tvg-id="273874" group-title="DAZN",Events 17 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273874.m3u8
+#EXTINF:-1 tvg-id="273875" group-title="DAZN",Events 17 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273875.m3u8
+#EXTINF:-1 tvg-id="273876" group-title="DAZN",Events 17 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273876.m3u8
+#EXTINF:-1 tvg-id="273877" group-title="DAZN",Events 18 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273877.m3u8
+#EXTINF:-1 tvg-id="273878" group-title="DAZN",Events 18 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273878.m3u8
+#EXTINF:-1 tvg-id="273879" group-title="DAZN",Events 18 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273879.m3u8
+#EXTINF:-1 tvg-id="273880" group-title="DAZN",Events 19 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273880.m3u8
+#EXTINF:-1 tvg-id="273881" group-title="DAZN",Events 19 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273881.m3u8
+#EXTINF:-1 tvg-id="273882" group-title="DAZN",Events 19 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273882.m3u8
+#EXTINF:-1 tvg-id="273883" group-title="DAZN",Events 2 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273883.m3u8
+#EXTINF:-1 tvg-id="273884" group-title="DAZN",Events 2 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273884.m3u8
+#EXTINF:-1 tvg-id="273885" group-title="DAZN",Events 2 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273885.m3u8
+#EXTINF:-1 tvg-id="273886" group-title="DAZN",Events 20 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273886.m3u8
+#EXTINF:-1 tvg-id="273887" group-title="DAZN",Events 20 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273887.m3u8
+#EXTINF:-1 tvg-id="273888" group-title="DAZN",Events 20 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273888.m3u8
+#EXTINF:-1 tvg-id="273889" group-title="DAZN",Events 21 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273889.m3u8
+#EXTINF:-1 tvg-id="273890" group-title="DAZN",Events 21 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273890.m3u8
+#EXTINF:-1 tvg-id="273891" group-title="DAZN",Events 21 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273891.m3u8
+#EXTINF:-1 tvg-id="273892" group-title="DAZN",Events 22 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273892.m3u8
+#EXTINF:-1 tvg-id="273893" group-title="DAZN",Events 22 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273893.m3u8
+#EXTINF:-1 tvg-id="273894" group-title="DAZN",Events 22 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273894.m3u8
+#EXTINF:-1 tvg-id="273895" group-title="DAZN",Events 23 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273895.m3u8
+#EXTINF:-1 tvg-id="273896" group-title="DAZN",Events 23 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273896.m3u8
+#EXTINF:-1 tvg-id="273897" group-title="DAZN",Events 23 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273897.m3u8
+#EXTINF:-1 tvg-id="273898" group-title="DAZN",Events 24 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273898.m3u8
+#EXTINF:-1 tvg-id="273899" group-title="DAZN",Events 24 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273899.m3u8
+#EXTINF:-1 tvg-id="273900" group-title="DAZN",Events 24 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273900.m3u8
+#EXTINF:-1 tvg-id="273901" group-title="DAZN",Events 25 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273901.m3u8
+#EXTINF:-1 tvg-id="273902" group-title="DAZN",Events 25 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273902.m3u8
+#EXTINF:-1 tvg-id="273903" group-title="DAZN",Events 25 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273903.m3u8
+#EXTINF:-1 tvg-id="273904" group-title="DAZN",Events 3 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273904.m3u8
+#EXTINF:-1 tvg-id="273905" group-title="DAZN",Events 3 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273905.m3u8
+#EXTINF:-1 tvg-id="273906" group-title="DAZN",Events 3 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273906.m3u8
+#EXTINF:-1 tvg-id="273907" group-title="DAZN",Events 4 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273907.m3u8
+#EXTINF:-1 tvg-id="273908" group-title="DAZN",Events 4 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273908.m3u8
+#EXTINF:-1 tvg-id="273909" group-title="DAZN",Events 4 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273909.m3u8
+#EXTINF:-1 tvg-id="273910" group-title="DAZN",Events 5 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273910.m3u8
+#EXTINF:-1 tvg-id="273911" group-title="DAZN",Events 5 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273911.m3u8
+#EXTINF:-1 tvg-id="273912" group-title="DAZN",Events 5 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273912.m3u8
+#EXTINF:-1 tvg-id="273913" group-title="DAZN",Events 6 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273913.m3u8
+#EXTINF:-1 tvg-id="273914" group-title="DAZN",Events 6 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273914.m3u8
+#EXTINF:-1 tvg-id="273915" group-title="DAZN",Events 6 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273915.m3u8
+#EXTINF:-1 tvg-id="273916" group-title="DAZN",Events 7 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273916.m3u8
+#EXTINF:-1 tvg-id="273917" group-title="DAZN",Events 7 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273917.m3u8
+#EXTINF:-1 tvg-id="273918" group-title="DAZN",Events 7 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273918.m3u8
+#EXTINF:-1 tvg-id="273919" group-title="DAZN",Events 8 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273919.m3u8
+#EXTINF:-1 tvg-id="273920" group-title="DAZN",Events 8 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273920.m3u8
+#EXTINF:-1 tvg-id="273921" group-title="DAZN",Events 8 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273921.m3u8
+#EXTINF:-1 tvg-id="273922" group-title="DAZN",Events 9 FHD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273922.m3u8
+#EXTINF:-1 tvg-id="273923" group-title="DAZN",Events 9 HD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273923.m3u8
+#EXTINF:-1 tvg-id="273924" group-title="DAZN",Events 9 SD
+http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/273924.m3u8
 #EXTINF:-1 tvg-logo="http://tiramo.nexex.pw:2052/images/24dcf29dc4b86cfe721d0f12b3dec1e9.jpg" group-title="0-9 -SERIE TV",#1 Happy Family USA  S01 E01
 http://voddex.tenderly.tf:2052/series/1iI6xSzLDs/2gMkmltVBT/845669.mp4
 #EXTINF:-1 tvg-logo="http://tiramo.nexex.pw:2052/images/24dcf29dc4b86cfe721d0f12b3dec1e9.jpg" group-title="0-9 -SERIE TV",#1 Happy Family USA  S01 E02
