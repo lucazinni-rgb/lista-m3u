@@ -5971,22 +5971,6 @@ http://sportsonliinne.click/channels/hd/hd1.php
 http://sportsonliinne.click/channels/pt/eleven1.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/araboinglesespagna.png" group-title="DOMENICA",03:07 Guadalajara vs Cruz Azul
 http://sportsonliinne.click/channels/hd/hd11.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:00 NBA: Brooklyn Nets vs Boston Celtics [NBA]",NBA 01
-https://la18tv.su/vivo/canal.php?stream=nba01
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney32
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Telemundo
-https://la18tv.su/vivo/canal.php?stream=telemundo
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Universo
-https://la18tv.su/vivo/canal.php?stream=universo
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 NBA: Oklahoma City Thunder vs Toronto Raptors [NBA]",NBA 02
-https://la18tv.su/vivo/canal.php?stream=nba02
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:00 Copa Chile: Colo-Colo vs Universidad de Chile [Chile]",MAX 01
-https://la18tv.su/vivo/canal.php?stream=max1
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:00 Copa Chile: Colo-Colo vs Universidad de Chile [Chile]",TNT Sports Premiun CL
-https://la18tv.su/vivo/canal.php?stream=tntsportschile
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:00 Copa Chile: Colo-Colo vs Universidad de Chile [Chile]",TNT Sports Premium CL Movil
-https://www.tarjetarojita.xyz/sw3.html?get=https://www.tarjetarojita.xyz/repro/tntchile.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:05 NFL: Las Vegas Raiders vs Los Angeles Chargers [NFL]",ESPN7
 https://la18tv.su/vivo/canal.php?stream=espn7
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 22:05 NFL: Las Vegas Raiders vs Los Angeles Chargers [NFL]",Disney+
@@ -6021,10 +6005,10 @@ https://www.tarjetarojita.xyz/sw3.html?get=https://www.tarjetarojita.xyz/repro/t
 https://la18tv.su/vivo/canal.php?stream=max2
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",Win Sports +
 https://la18tv.su/vivo/canal.php?stream=winsportsplus
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",Win Sports + | opc3
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/winplus.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",FOX Deportes
 https://la18tv.su/vivo/canal.php?stream=foxdeportes
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",Win Sports + | opc3
+https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/winplus.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 00:30 Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga [Colombia]",FOX Deportes | Móvil
 https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 01:00 NBA: San Antonio Spurs vs LA Clippers [NBA]",NBA 05
@@ -6043,10 +6027,12 @@ https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.h
 https://la18tv.su/vivo/canal.php?stream=espnmx
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:00 NBA: Sacramento Kings vs New Orleans Pelicans [NBA]",NBA 06
 https://la18tv.su/vivo/canales.php?stream=nba06
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",FOX Deportes
-https://la18tv.su/vivo/canal.php?stream=foxdeportes
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",Telemundo
 https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",Amazon Prime
+https://la18tv.su/vivo/canal.php?stream=amazon_prime1
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",FOX Deportes
+https://la18tv.su/vivo/canal.php?stream=foxdeportes
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 03:07 Liga MX: Chivas vs Cruz Azul [México]",FOX Deportes | Móvil
 https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html
 #EXTINF:-1 tvg-id="293074" group-title="DAZN",DAZN 1 SD
