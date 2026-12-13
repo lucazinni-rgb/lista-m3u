@@ -5971,38 +5971,8 @@ http://sportsonliinne.click/channels/hd/hd1.php
 http://sportsonliinne.click/channels/pt/eleven1.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/araboinglesespagna.png" group-title="DOMENICA",03:07 Guadalajara vs Cruz Azul
 http://sportsonliinne.click/channels/hd/hd11.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Carolina Panthers vs New Orleans Saints [NFL]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney39
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",ESPN7
-https://la18tv.su/vivo/canal.php?stream=espn7
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney23
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Washington Commanders vs Houston Texans [NFL]",ESPN7 Movil
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",ESPN5
-https://la18tv.su/vivo/canal.php?stream=espn5
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney26
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL: Cincinnati Bengals vs Kansas City Chiefs [NFL]",ESPN5 Movil
-https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NFL Redzone [NFL]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney24
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:00 NHL: Carolina Hurricanes vs Boston Bruins [NHL]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney39
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 19:30 Bundesliga: Werder Bremen vs Bayer Leverkusen [Alemania]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney25
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Premier League: Crystal Palace vs Manchester United [Inglaterra]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney27
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Premier League: Crystal Palace vs Manchester United [Inglaterra]",USA Network
-https://la18tv.su/vivo/canal.php?stream=usanetwork
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Premier League: Crystal Palace vs Manchester United [Inglaterra]",TNT 1 UK
-https://fubolazo.com/drm/tntsports1uk.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",Disney+
-https://la18tv.su/vivo/canal.php?stream=disney28
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",ESPN1 NL
-https://la18tv.su/vivo/canales.php?stream=espn1_nl
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eredivisie: Ajax vs Cambuur [Paises Bajos]",ESPN4 MX
-https://la18tv.su/vivo/canal.php?stream=espn4mx
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",ESPN2
 https://la18tv.su/vivo/canal.php?stream=espn2
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Ligue 1: Lyon vs Marseille [Francia]",Disney+
@@ -6041,6 +6011,10 @@ https://la18tv.su/vivo/canal.php?stream=nba01
 https://la18tv.su/vivo/canal.php?stream=bicolortv
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney32
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Telemundo
+https://la18tv.su/vivo/canal.php?stream=telemundo
+#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Amistoso Internacional: Estados Unidos vs Jamaica [Amistosos Paises]",Universo
+https://la18tv.su/vivo/canal.php?stream=universo
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 NBA: Oklahoma City Thunder vs Toronto Raptors [NBA]",NBA 02
 https://la18tv.su/vivo/canal.php?stream=nba02
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 21:30 Primeira Liga: Oporto vs Estrela [Portugal]",Dsports 2
@@ -339105,18 +339079,6 @@ http://f.premiumalta.site:8000/series/25epso/a250120/27595.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/25epso/a250120/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/25epso/a250120/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/25epso/a250120/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/25epso/a250120/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/25epso/a250120/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/25epso/a250120/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/25epso/a250120/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -346291,25 +346253,25 @@ http://f.premiumalta.site:8000/series/25epso/a250120/32430.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/25epso/a250120/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/25epso/a250120/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/25epso/a250120/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/25epso/a250120/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/25epso/a250120/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/25epso/a250120/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/25epso/a250120/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/25epso/a250120/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/25epso/a250120/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/25epso/a250120/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/25epso/a250120/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/25epso/a250120/17661.mkv
@@ -348855,42 +348817,6 @@ http://f.premiumalta.site:8000/series/25epso/a250120/37502.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/25epso/a250120/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/25epso/a250120/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/25epso/a250120/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/25epso/a250120/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/25epso/a250120/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/25epso/a250120/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/25epso/a250120/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/25epso/a250120/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/25epso/a250120/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/25epso/a250120/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/25epso/a250120/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/25epso/a250120/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/25epso/a250120/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/25epso/a250120/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/25epso/a250120/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/25epso/a250120/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/25epso/a250120/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/25epso/a250120/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/25epso/a250120/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 2",Absentia S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 2",Absentia S01 E02
@@ -354047,9 +353973,9 @@ http://f.premiumalta.site:8000/series/25epso/a250120/23785.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/25epso/a250120/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/25epso/a250120/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/25epso/a250120/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/25epso/a250120/27112.mp4
@@ -366233,6 +366159,8 @@ http://f.premiumalta.site:8000/series/25epso/a250120/37517.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/25epso/a250120/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/25epso/a250120/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -370597,6 +370525,8 @@ http://f.premiumalta.site:8000/series/25epso/a250120/37516.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/25epso/a250120/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/25epso/a250120/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -370661,6 +370591,8 @@ http://f.premiumalta.site:8000/series/25epso/a250120/37520.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/25epso/a250120/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/25epso/a250120/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -370963,6 +370895,10 @@ http://f.premiumalta.site:8000/series/25epso/a250120/37705.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/25epso/a250120/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/25epso/a250120/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/25epso/a250120/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/30lglod/a300722/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -379561,18 +379497,6 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/27595.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/30lglod/a300722/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/30lglod/a300722/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/30lglod/a300722/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/30lglod/a300722/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/30lglod/a300722/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/30lglod/a300722/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/30lglod/a300722/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -386747,25 +386671,25 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/32430.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/30lglod/a300722/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/30lglod/a300722/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/30lglod/a300722/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/30lglod/a300722/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/30lglod/a300722/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/30lglod/a300722/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/30lglod/a300722/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/30lglod/a300722/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/30lglod/a300722/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/30lglod/a300722/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/30lglod/a300722/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/30lglod/a300722/17661.mkv
@@ -389311,42 +389235,6 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/37502.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/30lglod/a300722/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/30lglod/a300722/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/30lglod/a300722/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/30lglod/a300722/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/30lglod/a300722/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/30lglod/a300722/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/30lglod/a300722/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/30lglod/a300722/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/30lglod/a300722/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/30lglod/a300722/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/30lglod/a300722/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/30lglod/a300722/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/30lglod/a300722/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/30lglod/a300722/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/30lglod/a300722/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/30lglod/a300722/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/30lglod/a300722/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/30lglod/a300722/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/30lglod/a300722/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 3",Absentia S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 3",Absentia S01 E02
@@ -394503,9 +394391,9 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/23785.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/30lglod/a300722/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/30lglod/a300722/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/30lglod/a300722/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/30lglod/a300722/27112.mp4
@@ -406689,6 +406577,8 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/37517.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/30lglod/a300722/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/30lglod/a300722/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -411053,6 +410943,8 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/37516.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/30lglod/a300722/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/30lglod/a300722/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -411117,6 +411009,8 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/37520.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/30lglod/a300722/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/30lglod/a300722/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -411419,6 +411313,10 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/37705.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/30lglod/a300722/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/30lglod/a300722/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/30lglod/a300722/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/Pintre77/Ago1622/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -420017,18 +419915,6 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/27595.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -427203,25 +427089,25 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/32430.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17661.mkv
@@ -429767,42 +429653,6 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37502.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 4",Absentia S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 4",Absentia S01 E02
@@ -434959,9 +434809,9 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/23785.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/27112.mp4
@@ -447145,6 +446995,8 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37517.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -451509,6 +451361,8 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37516.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -451573,6 +451427,8 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37520.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -451875,6 +451731,10 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37705.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/Pintre77/Ago1622/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/SCC5K5D7G/a100925/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -460473,18 +460333,6 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/27595.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -467659,25 +467507,25 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/32430.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17661.mkv
@@ -470223,42 +470071,6 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37502.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 5",Absentia S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 5",Absentia S01 E02
@@ -475415,9 +475227,9 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/23785.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/27112.mp4
@@ -487601,6 +487413,8 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37517.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -491965,6 +491779,8 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37516.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -492029,6 +491845,8 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37520.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -492331,6 +492149,10 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37705.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/bs21v3yftc184836/EoEOcoW8uY/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -500929,18 +500751,6 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/27595.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -508115,25 +507925,25 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/32430.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17661.mkv
@@ -510679,42 +510489,6 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37502.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 6",Absentia S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 6",Absentia S01 E02
@@ -515871,9 +515645,9 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/23785.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/27112.mp4
@@ -528057,6 +527831,8 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37517.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -532421,6 +532197,8 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37516.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -532485,6 +532263,8 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37520.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -532787,6 +532567,10 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37705.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/cenere/a300814/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -541385,18 +541169,6 @@ http://f.premiumalta.site:8000/series/cenere/a300814/27595.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/cenere/a300814/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/cenere/a300814/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/cenere/a300814/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/cenere/a300814/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/cenere/a300814/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/cenere/a300814/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/cenere/a300814/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -548571,25 +548343,25 @@ http://f.premiumalta.site:8000/series/cenere/a300814/32430.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/cenere/a300814/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/cenere/a300814/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/cenere/a300814/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/cenere/a300814/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/cenere/a300814/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/cenere/a300814/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/cenere/a300814/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/cenere/a300814/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/cenere/a300814/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/cenere/a300814/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/cenere/a300814/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/cenere/a300814/17661.mkv
@@ -551135,42 +550907,6 @@ http://f.premiumalta.site:8000/series/cenere/a300814/37502.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/cenere/a300814/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/cenere/a300814/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/cenere/a300814/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/cenere/a300814/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/cenere/a300814/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/cenere/a300814/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/cenere/a300814/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/cenere/a300814/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/cenere/a300814/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/cenere/a300814/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/cenere/a300814/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/cenere/a300814/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/cenere/a300814/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/cenere/a300814/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/cenere/a300814/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/cenere/a300814/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/cenere/a300814/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/cenere/a300814/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/cenere/a300814/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 7",Absentia S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 7",Absentia S01 E02
@@ -556327,9 +556063,9 @@ http://f.premiumalta.site:8000/series/cenere/a300814/23785.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/cenere/a300814/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/cenere/a300814/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/cenere/a300814/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/cenere/a300814/27112.mp4
@@ -568513,6 +568249,8 @@ http://f.premiumalta.site:8000/series/cenere/a300814/37517.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/cenere/a300814/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/cenere/a300814/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -572877,6 +572615,8 @@ http://f.premiumalta.site:8000/series/cenere/a300814/37516.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/cenere/a300814/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/cenere/a300814/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -572941,6 +572681,8 @@ http://f.premiumalta.site:8000/series/cenere/a300814/37520.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/cenere/a300814/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/cenere/a300814/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -573243,6 +572985,10 @@ http://f.premiumalta.site:8000/series/cenere/a300814/37705.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/cenere/a300814/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/cenere/a300814/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/cenere/a300814/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/parolla/10Dic16/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -581841,18 +581587,6 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/27595.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/parolla/10Dic16/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/parolla/10Dic16/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -589027,25 +588761,25 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/32430.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/parolla/10Dic16/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/parolla/10Dic16/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/parolla/10Dic16/17661.mkv
@@ -591591,42 +591325,6 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/37502.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/parolla/10Dic16/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/parolla/10Dic16/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 8",Absentia S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 8",Absentia S01 E02
@@ -596783,9 +596481,9 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/23785.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/parolla/10Dic16/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/parolla/10Dic16/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/parolla/10Dic16/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/parolla/10Dic16/27112.mp4
@@ -608969,6 +608667,8 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/37517.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/parolla/10Dic16/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -613333,6 +613033,8 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/37516.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/parolla/10Dic16/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -613397,6 +613099,8 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/37520.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/parolla/10Dic16/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -613699,6 +613403,10 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/37705.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/parolla/10Dic16/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/parolla/10Dic16/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/parolla/10Dic16/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0HM5H65sdM5xFzCAfFLwzFlQKA.jpg" group-title="-** FILM-COMMEDIA & COMICO **-",Il capo del mondo (2025)c
 http://f.premiumalta.site:8000/movie/vombas/15Ott23/33097.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bv9xQJjtX71oUVIUqNmZ9Qnnmxi.jpg" group-title="-** FILM-NETFLIX **-",Lost in Starlight (2025)Netflix.b
@@ -622297,18 +622005,6 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/27595.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/27672.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qYdj8LAPEZythQZ1EXwgD9VRF9H.jpg" group-title="--Serie Tv Apple tv+ --",Truth Be Told S03 E10
 http://f.premiumalta.site:8000/series/vombas/15Ott23/27764.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/5deb3ea88f305d8497f90fb9f34ee41b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E01
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19661.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/859940bdb38b9b378a0aa23a7fd61c17.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E02
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19662.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c8169d5a1c5784a198abfa521cd92b1b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E03
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19663.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/23b73494ab42fca951d8547d1b1c9967.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E04
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19664.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/2e889f0af6c31c13b52cb8a07458e16b.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E05
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19665.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/8d2c7a7ddc64b2c8144caa1b8a7d04ee.jpg" group-title="--Serie Tv Netflix--",Transformers: War for Cybertron: Il Regno S01 E06
-http://f.premiumalta.site:8000/series/vombas/15Ott23/19666.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f5a56598cf8e520361e9ab03685cf26a.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/20587.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/45aea6afa6af3b91bab9534e9c1fdbad.jpg" group-title="--Serie Tv  Amazon Prime--",Jack Ryan S01 E02
@@ -629483,25 +629179,25 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/32430.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3210.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/ce3082c39eb81c5325829d311f73c8d1.jpg" group-title="--Serie Tv Rai--",FBI S02 E02
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3211.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E03
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3340.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E04
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3341.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E05
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3528.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E06
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3529.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E07
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3658.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E08
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3659.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E09
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3830.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E10
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3831.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E11
 http://f.premiumalta.site:8000/series/vombas/15Ott23/4155.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/b0b06a725bdf5ae6366b244c3229f069.jpg" group-title="--Serie Tv Rai--",FBI S02 E12
 http://f.premiumalta.site:8000/series/vombas/15Ott23/4156.mkv
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/6c2c065f070bda2d6fde8db1442bcf36.jpg" group-title="--Serie Tv Rai--",FBI S02 E13
 http://f.premiumalta.site:8000/series/vombas/15Ott23/17661.mkv
@@ -632047,42 +631743,6 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/37502.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37612.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/57d7a1a109cb54487ababf764d6d98d0.jpg" group-title="--Serie Tv Sky--",Babylon Berlin S05 E06
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37613.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/c1226868edb0fb35024a4ba950abcf04.jpg" group-title="--Serie Tv Netflix--",Baby S01 E01
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2710.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/338b348911d8d407a994e7097e6af5a2.jpg" group-title="--Serie Tv Netflix--",Baby S01 E02
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2711.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/887c4da2883dc9dcb2b8d3e75f103276.jpg" group-title="--Serie Tv Netflix--",Baby S01 E03
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2712.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/dcc52070ea326934fe331d8eec25d29c.jpg" group-title="--Serie Tv Netflix--",Baby S01 E04
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2713.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1ebcf74298196a2b364127775496ee08.jpg" group-title="--Serie Tv Netflix--",Baby S01 E05
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2714.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7bbf7718240ab9e0422bfbe8d8002913.jpg" group-title="--Serie Tv Netflix--",Baby S01 E06
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2715.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/d32a0e65dc739b5e1494d7b3b12ceac8.jpg" group-title="--Serie Tv Netflix--",Baby S02 E01
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2716.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cb60ba188b2e2f6d6fc2138864bbfb3f.jpg" group-title="--Serie Tv Netflix--",Baby S02 E02
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2717.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/940d32b3d4bd045c43a13a7915667e72.jpg" group-title="--Serie Tv Netflix--",Baby S02 E03
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2718.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e3dd97a90d54f3e2c3e147bbf91bbc1d.jpg" group-title="--Serie Tv Netflix--",Baby S02 E04
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2719.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/eb33fa64453a60d0c9b0b4c2c9e8c85a.jpg" group-title="--Serie Tv Netflix--",Baby S02 E05
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2720.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4a7ec28cea9bc389bf758380ba0fb4cb.jpg" group-title="--Serie Tv Netflix--",Baby S02 E06
-http://f.premiumalta.site:8000/series/vombas/15Ott23/2721.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/e6dcd9bb69b6dbda6979b841635ba955.jpg" group-title="--Serie Tv Netflix--",Baby S03 E01
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17677.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/47571c8064179ae6e7c15924442b0e4e.jpg" group-title="--Serie Tv Netflix--",Baby S03 E02
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17678.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/565a5a7f8e85b72536ca0b1cc0d0a726.jpg" group-title="--Serie Tv Netflix--",Baby S03 E03
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17679.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/b1d07cf218f7a264e4d701f2717007e9.jpg" group-title="--Serie Tv Netflix--",Baby S03 E04
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17680.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/4b179e340c54d2dc601b0e3a1f076d61.jpg" group-title="--Serie Tv Netflix--",Baby S03 E05
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17681.mkv
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1652e9bf7c983bd02b1c91e085115c2c.jpg" group-title="--Serie Tv Netflix--",Baby S03 E06
-http://f.premiumalta.site:8000/series/vombas/15Ott23/17682.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 10",Absentia S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/3177.mkv
 #EXTINF:-1 group-title="ZETANO / lista m3u 2 / ondemand 1 / 10",Absentia S01 E02
@@ -637239,9 +636899,9 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/23785.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/23878.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/1b71beeb414c52a618be60253e390e27.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E14
 http://f.premiumalta.site:8000/series/vombas/15Ott23/23961.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E15
 http://f.premiumalta.site:8000/series/vombas/15Ott23/24060.mp4
-#EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7419f4d102191cd7f09bfbd76dc4b4d7.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/10f9f14c4e1e08ee393482413511c88d.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E16
 http://f.premiumalta.site:8000/series/vombas/15Ott23/24187.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/075614d020b549d6940c163aaaad9c75.jpg" group-title="--Serie Tv Rai--",FBI: International S01 E17
 http://f.premiumalta.site:8000/series/vombas/15Ott23/27112.mp4
@@ -649425,6 +649085,8 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/37517.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37617.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ab40384e41694c566bb5fce5c7485bf9.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E05
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37659.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/ae6e6b8edc982d1f45bca455417f602d.jpg" group-title="--Serie Tv - Now & Infinity --",L'Istituto S02 E06
+http://f.premiumalta.site:8000/series/vombas/15Ott23/37779.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/1864dfe8dfbc14a73d3b36d2fd3829dd.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/33389.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:8000/images/77a2e744814974d5f429a3031397c052.jpg" group-title="--Serie Tv Netflix--",UNTAMED S01 E02
@@ -653789,6 +653451,8 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/37516.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37616.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/aeeda989cac01a999556674c2fb1a261.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E05
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37658.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/7eb1ce42635dd5aa52f3e062be07406b.jpg" group-title="--HBO--",City of God - The Fight Rages On S02 E06
+http://f.premiumalta.site:8000/series/vombas/15Ott23/37780.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37459.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/efa90bde708dd3450ca94b9528edac8c.jpg" group-title="--Nuove serie Tv--",I 12 segni di Valentina S01 E02
@@ -653853,6 +653517,8 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/37520.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37615.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/9efd4901d29aee4a463001e9a52ff8e7.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E03
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37662.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/257b21164412dad39042d9f846236f71.jpg" group-title="--Nuove serie Tv--",Segreti di stato S01 E04
+http://f.premiumalta.site:8000/series/vombas/15Ott23/37781.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/5477a062b1a533a66e2df636fcf37699.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37528.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/c894fef5a82a363ba829f08e4eff7267.jpg" group-title="--Serie Tv Disney+ --",L’imperatrice risposata S01 E02
@@ -654155,6 +653821,10 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/37705.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37706.mp4
 #EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/1da1cc4a4bcb88654d5abe1186a2b776.jpg" group-title="--Nuove serie Tv--",Yellowjackets . S04 E04
 http://f.premiumalta.site:8000/series/vombas/15Ott23/37761.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/fe3283a9333d6c71039ccd9c67d1e208.jpg" group-title="--Nuove serie Tv--",FBI . S08 E01
+http://f.premiumalta.site:8000/series/vombas/15Ott23/37782.mp4
+#EXTINF:-1 tvg-logo="http://163.172.55.138:8000/images/301c38023c6bcd9e4be889f6eca7f809.jpg" group-title="--Nuove serie Tv--",FBI . S08 E02
+http://f.premiumalta.site:8000/series/vombas/15Ott23/37783.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5DNMeesJKMh7LLCzvsXGPDciTAJ.jpg" group-title="ZETANO / lista m3u 2 / ondemand 2 / Film Popolari",On Swift Horses (2025) [Dramma Romance] ⭐6.1
 https://vixsrc.to/movie/1092506?lang=it
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4akm5FQdZFfNpYGgVyOEXi72eby.jpg" group-title="ZETANO / lista m3u 2 / ondemand 2 / Film Popolari",Echo Valley (2025) [Thriller Dramma] ⭐6.5
