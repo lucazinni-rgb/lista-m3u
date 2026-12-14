@@ -5931,10 +5931,6 @@ http://sportsonliinne.click/channels/bra/br1.php
 http://sportsonliinne.click/channels/hd/hd8.php
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/nero081/loghi/main/loghi/default.png" group-title="MARTEDÌ",02:00 NBA: San Antonio Spurs vs Cleveland Cavaliers
 http://sportsonliinne.click/channels/pt/sporttv1.php
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 04:00 Liga MX: Chivas vs Cruz Azul [México]",Telemundo
-https://la18tv.su/vivo/canal.php?stream=telemundo
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 04:00 Liga MX: Chivas vs Cruz Azul [México]",Amazonprime
-https://la18tv.su/vivo/canal.php?stream=amazon_prime4
 #EXTINF:-1 tvg-id="293074" group-title="DAZN",DAZN 1 SD
 http://liberato17.zapto.org:80/live/Fd@98Po@fJJ/k@01Re@xcJs/293074.m3u8
 #EXTINF:-1 tvg-id="293075" group-title="DAZN",DAZN 1 HD
