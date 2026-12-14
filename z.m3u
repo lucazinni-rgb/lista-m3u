@@ -5933,10 +5933,6 @@ http://sportsonliinne.click/channels/hd/hd8.php
 http://sportsonliinne.click/channels/pt/sporttv1.php
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 NHL: Ottawa Senators vs Buffalo Sabres [NHL]",Disney+
 https://la18tv.su/vivo/canal.php?stream=disney3
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eerste Divisie: Emmen vs Helmond Sport [Paises Bajos]",ESPN2 NL
-https://la18tv.su/vivo/canales.php?stream=espn2_nl
-#EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:00 Eerste Divisie: FC Volendam vs FC Eindhoven [Paises Bajos]",ESPN1 NL
-https://la18tv.su/vivo/canales.php?stream=espn1_nl
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:30 Segunda División: Eldense vs FC Andorra [España]",LaLiga TV Hypermotion
 https://la18tv.su/vivo/canal.php?stream=hypermotion1
 #EXTINF:-1 group-title="ZETANO / lista m3u 1 / iptv / SPORT / EVENTI SPORT (Dns) / 20:45 Serie A: Juventus vs Monza [Italia]",ESPN5
@@ -356909,22 +356905,6 @@ http://f.premiumalta.site:8000/series/25epso/a250120/24423.mp4
 http://f.premiumalta.site:8000/series/25epso/a250120/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/25epso/a250120/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/25epso/a250120/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/25epso/a250120/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/25epso/a250120/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/25epso/a250120/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/25epso/a250120/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/25epso/a250120/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/25epso/a250120/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/25epso/a250120/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/25epso/a250120/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -397327,22 +397307,6 @@ http://f.premiumalta.site:8000/series/30lglod/a300722/24423.mp4
 http://f.premiumalta.site:8000/series/30lglod/a300722/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/30lglod/a300722/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/30lglod/a300722/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/30lglod/a300722/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/30lglod/a300722/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/30lglod/a300722/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/30lglod/a300722/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/30lglod/a300722/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/30lglod/a300722/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/30lglod/a300722/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/30lglod/a300722/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -437745,22 +437709,6 @@ http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24423.mp4
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/Pintre77/Ago1622/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -478163,22 +478111,6 @@ http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24423.mp4
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/SCC5K5D7G/a100925/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -518581,22 +518513,6 @@ http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24423.mp4
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/bs21v3yftc184836/EoEOcoW8uY/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -558999,22 +558915,6 @@ http://f.premiumalta.site:8000/series/cenere/a300814/24423.mp4
 http://f.premiumalta.site:8000/series/cenere/a300814/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/cenere/a300814/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/cenere/a300814/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/cenere/a300814/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/cenere/a300814/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/cenere/a300814/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/cenere/a300814/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/cenere/a300814/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/cenere/a300814/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/cenere/a300814/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/cenere/a300814/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -599417,22 +599317,6 @@ http://f.premiumalta.site:8000/series/parolla/10Dic16/24423.mp4
 http://f.premiumalta.site:8000/series/parolla/10Dic16/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/parolla/10Dic16/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/parolla/10Dic16/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/parolla/10Dic16/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
@@ -639835,22 +639719,6 @@ http://f.premiumalta.site:8000/series/vombas/15Ott23/24423.mp4
 http://f.premiumalta.site:8000/series/vombas/15Ott23/24424.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/f8a93307711ef26a6e21ae228d5be0c0.jpg" group-title="--Serie Tv Netflix--",First Kill S01 E08
 http://f.premiumalta.site:8000/series/vombas/15Ott23/24425.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JBNhdbNKVI01RGVRkmVfPOThXf.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E01
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24426.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAUbPiceccLAu83S4R186MxP8go.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E02
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24427.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDPICKoOBjV7Gp27YfX8GlRwD5p.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E03
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24428.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BHwNchuTA2BUNzi0DSJ9RC5arU.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E04
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24429.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pW7aRaa5GdlYQIin7ObAw7Fe7TI.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E05
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24430.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3v5HZYyioLeheDFHByXIn2WWRq.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E06
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24431.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kYGuDHKEmoH6Vcg0y0mMPfdIxmv.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E07
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24432.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOmSI03FUPGVjHpBNXHqcZuNJgr.jpg" group-title="--Serie Tv Netflix--",Privacy S01 E08
-http://f.premiumalta.site:8000/series/vombas/15Ott23/24433.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/cddb6ae462d6ca7199c98f42a8550958.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E01
 http://f.premiumalta.site:8000/series/vombas/15Ott23/24463.mp4
 #EXTINF:-1 tvg-logo="http://195.154.166.57:25461/images/7cb6c45dbc82073a979bc829d90ee6b9.jpg" group-title="--Serie Tv Netflix--",Condominio Maldivas S01 E02
