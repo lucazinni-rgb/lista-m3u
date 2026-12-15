@@ -1,33 +1,46 @@
+
 {
   // File di personalizzazione. Le righe che iniziano con // sono commenti.
-  // Tutte le sezioni sono facoltative: cancella quelle che non ti servono.
-  // I nomi da cercare ("match...") sono quelli ORIGINALI della W3U.
+  // Tutte le sezioni sono facoltative.
 
-  // Guida TV (EPG) in formato XMLTV, se ne hai una
+  // Guida TV (EPG)
   "epg_url": "",
 
-  // Regole sui singoli canali, applicate dall'alto in basso.
-  // Condizioni (anche combinate): match (nome esatto), match_contains (contiene),
-  //   match_regex (espressione regolare), match_group (gruppo esatto), match_url (url contiene)
-  // Valori modificabili: name, group, logo, tvg_id, url, referer, user_agent, hide (true = nascondi)
+  // Regole sui singoli canali
   "channels": [
     { "match": "Nome canale di esempio", "name": "Nuovo nome", "group": "Preferiti" },
     { "match_contains": "esempio-logo", "logo": "https://esempio.it/logo.png" },
     { "match_regex": "(?i)\\btest\\b", "hide": true }
   ],
 
-  // Rinomina interi gruppi: "nome attuale": "nome nuovo"
+  // Rinomina interi gruppi
   "rename_groups": {
     "Gruppo di esempio": "Gruppo rinominato"
   },
 
-  // Gruppi da escludere del tutto (nome DOPO l'eventuale rinomina)
-  "hide_groups": ["JURGEN", "ATTENZIONE MOLTI LINK SPORTIVI", "PARTONO SOLO CON VPN", "PER FIRESTICK USARE WISEPLAY CON BROWSER", "CERCA BENE IN OGNI SEZIONE L'EVENTO", "PASQUALE ACE LINK", "NELLO SPECIAL SPORT ACESTREAM", "CORRY744", "NOSTRADAMUS"],
+  // Gruppi da escludere
+  "hide_groups": [
+    "JURGEN",
+    "ATTENZIONE MOLTI LINK SPORTIVI",
+    "PARTONO SOLO CON VPN",
+    "PER FIRESTICK USARE WISEPLAY CON BROWSER",
+    "CERCA BENE IN OGNI SEZIONE L'EVENTO",
+    "PASQUALE ACE LINK",
+    "NELLO SPECIAL SPORT ACESTREAM",
+    "CORRY744",
+    "NOSTRADAMUS"
+  ],
 
-  // Ordine dei gruppi nella lista; quelli non elencati vengono dopo
+  // Gruppi o sottogruppi da includere anche se esclusi da hide_groups.
+  // Il confronto avviene sul percorso completo della directory.
+  "include_groups": [
+    "JURGEN/CALCIO"
+  ],
+
+  // Ordine dei gruppi
   "group_order": ["Preferiti"],
 
-  // Canali da aggiungere a mano in fondo
+  // Canali da aggiungere manualmente
   "add": [
     // { "name": "Mio canale", "url": "https://...", "group": "Preferiti", "logo": "" }
   ]
