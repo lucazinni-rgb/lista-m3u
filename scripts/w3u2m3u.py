@@ -622,5 +622,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, RuntimeError, OSError) as exc:
+    except (ValueError, RuntimeError, OSError) as exc: 
         sys.exit(f"ERRORE: {exc}")
