@@ -264,7 +264,24 @@ def parse_m3u(raw, group, base_url):
     current = None
     pending_referer = ""
     pending_user_agent = ""
-    pending_group = group
+    # Gruppo dichiarato dalla playlist M3U remota, distinto dal contenitore W3U.
+    pending_group = ""
+
+    def qualify_group(local_group):
+        """Mantiene il contenitore W3U come prefisso del gruppo M3U."""
+        local_group = (local_group or "").strip()
+        parent_group = (group or "").strip()
+
+        if not local_group:
+            return parent_group
+        if not parent_group:
+            return local_group
+
+        local_cf = local_group.casefold()
+        parent_cf = parent_group.casefold()
+        if local_cf == parent_cf or local_cf.startswith(parent_cf + " / "):
+            return local_group
+        return f"{parent_group} / {local_group}"
 
     for original_line in raw.splitlines():
         line = original_line.strip()
@@ -277,7 +294,7 @@ def parse_m3u(raw, group, base_url):
             current = {
                 "name": attrs.get("tvg-name") or display_name.strip() or "Senza nome",
                 "url": "",
-                "group": attrs.get("group-title") or pending_group or group,
+                "group": qualify_group(attrs.get("group-title") or pending_group),
                 "logo": attrs.get("tvg-logo", ""),
                 "tvg_id": attrs.get("tvg-id", ""),
                 "referer": "",
@@ -297,7 +314,7 @@ def parse_m3u(raw, group, base_url):
             continue
 
         if line.startswith("#EXTGRP:"):
-            pending_group = line[len("#EXTGRP:"):].strip() or group
+            pending_group = line[len("#EXTGRP:"):].strip()
             continue
 
         if line.startswith("#"):
