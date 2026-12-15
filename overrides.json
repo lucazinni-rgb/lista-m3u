@@ -34,7 +34,7 @@
   // Gruppi o sottogruppi da includere anche se esclusi da hide_groups.
   // Il confronto avviene sul percorso completo della directory.
   "include_groups": [
-    "LISTE IPTV"
+    //"LISTE IPTV"
   ],
 
   // Ordine dei gruppi
