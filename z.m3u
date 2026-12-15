@@ -723947,6 +723947,12 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/500px-Twentyseven_logo.svg.png" group-title="GIO / ITALIA CANALI FREE / Mediaset",TwentySeven
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Mediaset_Italia_%28TV_channel%29.png" group-title="GIO / ITALIA CANALI FREE / Mediaset",Mediaset Italia, America
+https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Mediaset_Italia_%28TV_channel%29.png" group-title="GIO / ITALIA CANALI FREE / Mediaset",Mediaset Italia, Europa
+https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Mediaset_Italia_%28TV_channel%29.png" group-title="GIO / ITALIA CANALI FREE / Mediaset",Mediaset Italia, Australia
+https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 #EXTINF:-1 tvg-logo="https://www.mr-loto.it/wp-content/uploads/2020/11/screensaver-su-tv-samsung.jpg" group-title="GIO / ITALIA CANALI FREE / Tv varie",ACQUARIO
 http://iptv.prosto.tv:7000/ch325/video.m3u8
 #EXTINF:-1 tvg-logo="https://itkam.org/wp-content/uploads/2019/02/uninettuno.jpg" group-title="GIO / ITALIA CANALI FREE / Tv varie",UniNettuno University TV
