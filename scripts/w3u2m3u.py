@@ -20,6 +20,7 @@ import re
 import sys
 import time
 import socket
+import os
 import urllib.request
 import urllib.error
 
@@ -563,22 +564,90 @@ def main():
     if kind != "json":
         sys.exit("ERRORE: la playlist principale deve essere una W3U in formato JSON.")
 
-    channels = []
-    walk(
-        root_content, "", follow, 0, channels,
-        hidden, root_url
-    )
+    # Elabora separatamente ogni gruppo di primo livello (root), mantenendo
+    # un'unica cache globale: ogni URL remota viene considerata una sola volta
+    # nell'intera esecuzione, anche se compare in root differenti.
+    root_groups = root_content.get("groups", []) or []
+    root_channels = {}
+    root_names = []
 
-    total_before_overrides = len(channels)
-    channels = apply_overrides(channels, overrides)
+    if root_groups:
+        for index, root_node in enumerate(root_groups, start=1):
+            root_name = str(root_node.get("name") or f"ROOT_{index}").strip()
+            if not root_name:
+                root_name = f"ROOT_{index}"
+            root_names.append(root_name)
+            current_channels = []
+            walk(
+                {"groups": [root_node]}, "", follow, 0, current_channels,
+                hidden, root_url
+            )
+            for channel in current_channels:
+                channel["_root"] = root_name
+            root_channels[root_name] = current_channels
+    else:
+        # Compatibilità con W3U che non organizzano i contenuti in gruppi root.
+        root_name = "ROOT"
+        root_names.append(root_name)
+        current_channels = []
+        walk(root_content, "", follow, 0, current_channels, hidden, root_url)
+        for channel in current_channels:
+            channel["_root"] = root_name
+        root_channels[root_name] = current_channels
 
+    all_channels = [
+        channel
+        for root_name in root_names
+        for channel in root_channels.get(root_name, [])
+    ]
+    total_before_overrides = len(all_channels)
+
+    # Applica le regole una sola volta sull'insieme completo, così gli
+    # overrides non vengono ripetuti. Le voci aggiunte manualmente (add)
+    # vengono assegnate al primo root.
+    all_channels = apply_overrides(all_channels, overrides)
+    first_root = root_names[0] if root_names else "ROOT"
+    for channel in all_channels:
+        channel.setdefault("_root", first_root)
+
+    # Ricostruisce i file separati dopo rename/hide/order e dopo gli overrides.
+    split_channels = {name: [] for name in root_names}
+    for channel in all_channels:
+        root_name = channel.get("_root", first_root)
+        split_channels.setdefault(root_name, []).append(channel)
+
+    output_dir = os.path.dirname(os.path.abspath(argv[1]))
+    epg_url = overrides.get("epg_url", "")
+    written = 0
+    used_filenames = set()
+
+    for root_name in root_names:
+        # Nomi adatti a file Windows/Linux; conserva maiuscole e spazi.
+        filename = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", root_name).strip(" .")
+        filename = filename or "ROOT"
+        candidate = f"{filename}.m3u"
+        if candidate.casefold() in used_filenames:
+            candidate = f"{filename}_{root_names.index(root_name) + 1}.m3u"
+        used_filenames.add(candidate.casefold())
+        output_path = os.path.join(output_dir, candidate)
+        root_list = split_channels.get(root_name, [])
+        with open(output_path, "w", encoding="utf-8", newline="\n") as file:
+            file.write(to_m3u(root_list, epg_url))
+        print(f"File creato: {output_path} ({len(root_list)} canali)")
+        written += len(root_list)
+
+    # Mantiene anche il file aggregato indicato nella riga di comando per
+    # compatibilità con il workflow attuale. Potrà essere rimosso dal workflow
+    # quando si passerà a pubblicare esclusivamente i file per root.
     with open(argv[1], "w", encoding="utf-8", newline="\n") as file:
-        file.write(to_m3u(channels, overrides.get("epg_url", "")))
+        file.write(to_m3u(all_channels, epg_url))
 
     print("")
     print("RIEPILOGO CONVERSIONE")
+    print(f"Root elaborati: {len(root_names)}")
     print(f"Canali recuperati prima degli overrides: {total_before_overrides}")
-    print(f"Canali scritti in {argv[1]}: {len(channels)}")
+    print(f"Canali scritti nei file per root: {written}")
+    print(f"Canali scritti nel file aggregato {argv[1]}: {len(all_channels)}")
     print("Nota: i gruppi non scaricabili sono elencati nei messaggi [warn].")
 
 
