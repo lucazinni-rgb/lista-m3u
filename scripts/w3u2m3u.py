@@ -576,6 +576,16 @@ def main():
             root_name = str(root_node.get("name") or f"ROOT_{index}").strip()
             if not root_name:
                 root_name = f"ROOT_{index}"
+
+            # Un root nascosto va escluso prima di walk(): non deve essere
+            # elaborato né comparire tra i file M3U da generare.
+            if is_hidden(root_name, hidden):
+                print(
+                    f"[info] root '{root_name}' presente in hide_groups: "
+                    "ignorato (nessun file generato)"
+                )
+                continue
+
             root_names.append(root_name)
             current_channels = []
             walk(
@@ -631,23 +641,32 @@ def main():
         used_filenames.add(candidate.casefold())
         output_path = os.path.join(output_dir, candidate)
         root_list = split_channels.get(root_name, [])
+        if not root_list:
+            print(
+                f"[info] root '{root_name}' senza canali: "
+                "nessun file M3U generato"
+            )
+            continue
+
         with open(output_path, "w", encoding="utf-8", newline="\n") as file:
             file.write(to_m3u(root_list, epg_url))
         print(f"File creato: {output_path} ({len(root_list)} canali)")
         written += len(root_list)
 
-    # Mantiene anche il file aggregato indicato nella riga di comando per
-    # compatibilità con il workflow attuale. Potrà essere rimosso dal workflow
-    # quando si passerà a pubblicare esclusivamente i file per root.
-    with open(argv[1], "w", encoding="utf-8", newline="\n") as file:
-        file.write(to_m3u(all_channels, epg_url))
+    # Il file aggregato (normalmente z.m3u) non deve essere generato.
+    # Se esiste da una precedente esecuzione o è presente nel checkout,
+    # lo rimuove per evitare che venga pubblicato accidentalmente.
+    aggregate_path = os.path.abspath(argv[1])
+    if os.path.isfile(aggregate_path):
+        os.remove(aggregate_path)
+        print(f"[info] file aggregato rimosso: {aggregate_path}")
 
     print("")
     print("RIEPILOGO CONVERSIONE")
     print(f"Root elaborati: {len(root_names)}")
     print(f"Canali recuperati prima degli overrides: {total_before_overrides}")
     print(f"Canali scritti nei file per root: {written}")
-    print(f"Canali scritti nel file aggregato {argv[1]}: {len(all_channels)}")
+    print("File M3U aggregato: non generato")
     print("Nota: i gruppi non scaricabili sono elencati nei messaggi [warn].")
 
 
