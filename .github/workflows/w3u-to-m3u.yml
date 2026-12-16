@@ -4,9 +4,9 @@ on:
   schedule:
     - cron: "*/30 * * * *"
 
-  push:
-    paths:
-      - "overrides.json"
+  #push:
+    #paths:
+      #- "overrides.json"
       #- "scripts/w3u2m3u.py"
       #- ".github/workflows/w3u-to-m3u.yml"
 
