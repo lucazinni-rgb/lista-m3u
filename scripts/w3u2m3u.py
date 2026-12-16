@@ -6,17 +6,13 @@ Supporta:
 - W3U JSON con commenti e virgole finali
 - link W3U e M3U remoti, anche relativi
 - URL con spazi e caratteri speciali
-- retry solo per errori potenzialmente temporanei
+- un solo tentativo HTTP per ogni URL remoto, con cache dei risultati
 - esclusione dei gruppi configurati in overrides.json
 - personalizzazioni, aggiunte e ordinamento dei canali
 
 Uso:
   python scripts/w3u2m3u.py <input.w3u | URL> <output.m3u>
       [--overrides overrides.json] [--follow-links]
-      [--max-output-mb 90]
-
-La conversione rimuove solo i duplicati identici (nome + URL + gruppo).
-Per sicurezza, l'output non viene sostituito se supera il limite dimensionale.
 """
 
 import json
@@ -26,17 +22,15 @@ import time
 import socket
 import urllib.request
 import urllib.error
-import os
-import tempfile
 
 from urllib.parse import (
     urlsplit, urlunsplit, urljoin, quote, parse_qsl, urlencode
 )
 
 MAX_DEPTH = 5
-MAX_RETRIES = 3
 TIMEOUT = 30
-RETRY_HTTP_STATUS = {429, 500, 502, 503, 504}
+REMOTE_CACHE = {}  # URL remota -> risultato oppure errore del primo tentativo
+REMOTE_CONSIDERED = set()  # URL già incontrate: non vengono elaborate una seconda volta
 SENSITIVE_QUERY_KEYS = {
     "username", "user", "password", "pass", "token",
     "access_token", "api_key", "apikey"
@@ -72,35 +66,6 @@ def safe_url(url):
         ))
     except Exception:
         return "<URL non disponibile>"
-
-
-def is_transient_network_error(exc):
-    """True solo per errori di rete che possono risolversi con un nuovo tentativo."""
-    if isinstance(exc, socket.gaierror):
-        # EAI_NONAME / EAI_NODATA: nome inesistente o senza record.
-        # EAI_AGAIN: errore DNS temporaneo.
-        return getattr(exc, "errno", None) == getattr(socket, "EAI_AGAIN", -3)
-
-    if isinstance(exc, (TimeoutError, ConnectionResetError, ConnectionAbortedError)):
-        return True
-
-    if isinstance(exc, OSError):
-        return exc.errno in {
-            101,  # Network is unreachable
-            103,  # Software caused connection abort
-            104,  # Connection reset by peer
-            110,  # Connection timed out
-            111,  # Connection refused (può essere temporaneo, ma non sempre)
-        }
-
-    return False
-
-
-def network_error_reason(exc):
-    """Estrae la causa reale degli errori urllib."""
-    if isinstance(exc, urllib.error.URLError):
-        return exc.reason
-    return exc
 
 
 # ---------------------------------------------------------------- lettura JSON
@@ -181,79 +146,58 @@ def classify_content(raw, source):
 def load(source, base_url=None):
     """
     Carica una risorsa locale o remota.
+    Per ogni URL remoto effettua un solo tentativo HTTP per tutta la
+    conversione: anche se richiamato da più gruppi, riutilizza il risultato
+    oppure restituisce lo stesso errore senza contattare nuovamente il server.
     Restituisce (tipo, contenuto, URL finale).
-    tipo è 'json' oppure 'm3u'.
     """
     if re.match(r"^https?://", str(source), re.IGNORECASE) or base_url:
         url = normalize_url(source, base_url)
-        last_error = None
+        REMOTE_CONSIDERED.add(url)
 
-        for attempt in range(MAX_RETRIES):
-            req = urllib.request.Request(
-                url,
-                headers={
-                    "User-Agent": "Mozilla/5.0 (compatible; W3U-to-M3U/1.0)",
-                    "Accept": "application/json, audio/x-mpegurl, "
-                              "application/vnd.apple.mpegurl, text/plain, */*",
-                    "Connection": "close",
-                },
-            )
+        if url in REMOTE_CACHE:
+            cached = REMOTE_CACHE[url]
+            if isinstance(cached, Exception):
+                raise RuntimeError(str(cached))
+            return cached
 
-            try:
-                with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
-                    raw = response.read().decode("utf-8-sig", errors="replace")
-                    final_url = response.geturl()
-
-                kind, content = classify_content(raw, final_url)
-                return kind, content, final_url
-
-            except urllib.error.HTTPError as exc:
-                detail = exc.read(250).decode("utf-8", errors="replace")
-                if exc.code in RETRY_HTTP_STATUS and attempt < MAX_RETRIES - 1:
-                    wait = 2 ** attempt
-                    print(
-                        f"[retry] HTTP {exc.code}; nuovo tentativo tra {wait}s: "
-                        f"{safe_url(url)}",
-                        file=sys.stderr,
-                    )
-                    time.sleep(wait)
-                    continue
-
-                raise RuntimeError(
-                    f"HTTP {exc.code} su {safe_url(url)}; "
-                    f"risposta: {detail[:180]!r}"
-                ) from exc
-
-            except (urllib.error.URLError, socket.gaierror, OSError, TimeoutError) as exc:
-                reason = network_error_reason(exc)
-                last_error = reason
-
-                # Un hostname inesistente/non registrato non migliora riprovando.
-                if isinstance(reason, socket.gaierror):
-                    if getattr(reason, "errno", None) != getattr(socket, "EAI_AGAIN", -3):
-                        raise RuntimeError(
-                            f"Errore DNS permanente per {safe_url(url)}: {reason}"
-                        ) from exc
-
-                if not is_transient_network_error(reason):
-                    raise RuntimeError(
-                        f"Errore di rete non ritentabile per {safe_url(url)}: {reason}"
-                    ) from exc
-
-                if attempt < MAX_RETRIES - 1:
-                    wait = 2 ** attempt
-                    print(
-                        f"[retry] {reason}; nuovo tentativo tra {wait}s: "
-                        f"{safe_url(url)}",
-                        file=sys.stderr,
-                    )
-                    time.sleep(wait)
-                    continue
-
-        raise RuntimeError(
-            f"Download fallito dopo {MAX_RETRIES} tentativi: "
-            f"{safe_url(url)}: {last_error}"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; W3U-to-M3U/1.0)",
+                "Accept": "application/json, audio/x-mpegurl, "
+                          "application/vnd.apple.mpegurl, text/plain, */*",
+                "Connection": "close",
+            },
         )
+
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+                raw = response.read().decode("utf-8-sig", errors="replace")
+                final_url = response.geturl()
+            REMOTE_CONSIDERED.add(normalize_url(final_url))
+
+            kind, content = classify_content(raw, final_url)
+            result = (kind, content, final_url)
+            REMOTE_CACHE[url] = result
+            print(f"[info] fonte remota scaricata (1 tentativo): {safe_url(url)}", file=sys.stderr)
+            return result
+
+        except urllib.error.HTTPError as exc:
+            detail = exc.read(250).decode("utf-8", errors="replace")
+            error = RuntimeError(
+                f"HTTP {exc.code} su {safe_url(url)}; risposta: {detail[:180]!r}"
+            )
+            REMOTE_CACHE[url] = error
+            raise error from exc
+
+        except (urllib.error.URLError, socket.gaierror, OSError, TimeoutError, ValueError) as exc:
+            reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+            error = RuntimeError(
+                f"Fonte non disponibile dopo l'unico tentativo per {safe_url(url)}: {reason}"
+            )
+            REMOTE_CACHE[url] = error
+            raise error from exc
 
     with open(source, encoding="utf-8-sig") as file:
         raw = file.read()
@@ -390,6 +334,19 @@ def walk(node, group, follow, depth, out, hidden=frozenset(), base_url=None):
                 file=sys.stderr,
             )
             continue
+
+        source_url = normalize_url(subgroup["url"], base_url)
+        if source_url in REMOTE_CONSIDERED:
+            print(
+                f"[info] fonte già considerata: {safe_url(source_url)} "
+                f"(gruppo '{group_name}' ignorato)",
+                file=sys.stderr,
+            )
+            continue
+
+        # Segna la fonte prima del download: anche in caso di errore, timeout,
+        # risposta non valida o redirect non verrà rivalutata in un altro ramo.
+        REMOTE_CONSIDERED.add(source_url)
 
         try:
             # Elaborazione transazionale: i canali del gruppo vengono aggiunti
@@ -568,82 +525,6 @@ def to_m3u(channels, epg_url=""):
     return "\n".join(output) + "\n"
 
 
-# ---------------------------------------------------------------- controlli output
-
-def deduplicate_channels(channels):
-    """Elimina solo doppioni identici nello stesso gruppo.
-
-    Lo stesso URL in gruppi diversi viene mantenuto: può essere una scelta
-    intenzionale della playlist sorgente e non va persa la classificazione.
-    """
-    seen = set()
-    result = []
-    removed = 0
-    for channel in channels:
-        key = (
-            str(channel.get("url") or "").strip(),
-            str(channel.get("group") or "").strip().casefold(),
-            str(channel.get("name") or "").strip().casefold(),
-        )
-        if key in seen:
-            removed += 1
-            continue
-        seen.add(key)
-        result.append(channel)
-    return result, removed
-
-
-def write_m3u_atomic(path, channels, epg_url="", max_bytes=90 * 1024 * 1024):
-    """Scrive in streaming su file temporaneo e sostituisce l'output solo se valido."""
-    destination = os.path.abspath(path)
-    directory = os.path.dirname(destination) or "."
-    fd, temporary = tempfile.mkstemp(prefix=".m3u-", suffix=".tmp", dir=directory)
-    size = 0
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as file:
-            def emit(line):
-                nonlocal size
-                encoded_size = len((line + "\n").encode("utf-8"))
-                size += encoded_size
-                if size > max_bytes:
-                    raise RuntimeError(
-                        f"M3U oltre il limite di sicurezza ({size / 1024 / 1024:.2f} MB; "
-                        f"limite {max_bytes / 1024 / 1024:.0f} MB). "
-                        "Output precedente preservato."
-                    )
-                file.write(line + "\n")
-
-            header = "#EXTM3U" + (f' url-tvg="{q(epg_url)}"' if epg_url else "")
-            emit(header)
-            for channel in channels:
-                attrs = []
-                if channel.get("tvg_id"):
-                    attrs.append(f'tvg-id="{q(channel["tvg_id"])}"')
-                if channel.get("logo"):
-                    attrs.append(f'tvg-logo="{q(channel["logo"])}"')
-                if channel.get("group"):
-                    attrs.append(f'group-title="{q(channel["group"])}"')
-                emit(
-                    "#EXTINF:-1"
-                    + (" " + " ".join(attrs) if attrs else "")
-                    + "," + q(channel.get("name"))
-                )
-                if channel.get("referer"):
-                    emit(f'#EXTVLCOPT:http-referrer={channel["referer"]}')
-                if channel.get("user_agent"):
-                    emit(f'#EXTVLCOPT:http-user-agent={channel["user_agent"]}')
-                emit(str(channel.get("url") or ""))
-
-        os.replace(temporary, destination)
-        return size
-    except Exception:
-        try:
-            os.remove(temporary)
-        except OSError:
-            pass
-        raise
-
-
 # ---------------------------------------------------------------- main
 
 def main():
@@ -652,19 +533,6 @@ def main():
     argv = [arg for arg in argv if arg != "--follow-links"]
 
     overrides_path = None
-    max_output_mb = 90
-    if "--max-output-mb" in argv:
-        index = argv.index("--max-output-mb")
-        if index + 1 >= len(argv):
-            sys.exit("ERRORE: specificare i MB dopo --max-output-mb")
-        try:
-            max_output_mb = float(argv[index + 1])
-            if max_output_mb <= 0:
-                raise ValueError
-        except ValueError:
-            sys.exit("ERRORE: --max-output-mb richiede un numero maggiore di zero")
-        del argv[index:index + 2]
-
     if "--overrides" in argv:
         index = argv.index("--overrides")
         if index + 1 >= len(argv):
@@ -703,22 +571,14 @@ def main():
 
     total_before_overrides = len(channels)
     channels = apply_overrides(channels, overrides)
-    before_deduplication = len(channels)
-    channels, duplicates_removed = deduplicate_channels(channels)
 
-    output_size = write_m3u_atomic(
-        argv[1], channels, overrides.get("epg_url", ""),
-        max_bytes=int(max_output_mb * 1024 * 1024),
-    )
+    with open(argv[1], "w", encoding="utf-8", newline="\n") as file:
+        file.write(to_m3u(channels, overrides.get("epg_url", "")))
 
     print("")
     print("RIEPILOGO CONVERSIONE")
     print(f"Canali recuperati prima degli overrides: {total_before_overrides}")
-    print(f"Canali dopo gli overrides: {before_deduplication}")
-    print(f"Doppioni identici rimossi (stesso nome, URL e gruppo): {duplicates_removed}")
     print(f"Canali scritti in {argv[1]}: {len(channels)}")
-    print(f"Dimensione M3U: {output_size / 1024 / 1024:.2f} MB")
-    print(f"Limite output configurato: {max_output_mb:g} MB")
     print("Nota: i gruppi non scaricabili sono elencati nei messaggi [warn].")
 
 
