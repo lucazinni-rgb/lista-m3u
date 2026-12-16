@@ -13,6 +13,10 @@ Supporta:
 Uso:
   python scripts/w3u2m3u.py <input.w3u | URL> <output.m3u>
       [--overrides overrides.json] [--follow-links]
+      [--max-output-mb 90]
+
+La conversione rimuove solo i duplicati identici (nome + URL + gruppo).
+Per sicurezza, l'output non viene sostituito se supera il limite dimensionale.
 """
 
 import json
@@ -22,6 +26,8 @@ import time
 import socket
 import urllib.request
 import urllib.error
+import os
+import tempfile
 
 from urllib.parse import (
     urlsplit, urlunsplit, urljoin, quote, parse_qsl, urlencode
@@ -562,6 +568,82 @@ def to_m3u(channels, epg_url=""):
     return "\n".join(output) + "\n"
 
 
+# ---------------------------------------------------------------- controlli output
+
+def deduplicate_channels(channels):
+    """Elimina solo doppioni identici nello stesso gruppo.
+
+    Lo stesso URL in gruppi diversi viene mantenuto: può essere una scelta
+    intenzionale della playlist sorgente e non va persa la classificazione.
+    """
+    seen = set()
+    result = []
+    removed = 0
+    for channel in channels:
+        key = (
+            str(channel.get("url") or "").strip(),
+            str(channel.get("group") or "").strip().casefold(),
+            str(channel.get("name") or "").strip().casefold(),
+        )
+        if key in seen:
+            removed += 1
+            continue
+        seen.add(key)
+        result.append(channel)
+    return result, removed
+
+
+def write_m3u_atomic(path, channels, epg_url="", max_bytes=90 * 1024 * 1024):
+    """Scrive in streaming su file temporaneo e sostituisce l'output solo se valido."""
+    destination = os.path.abspath(path)
+    directory = os.path.dirname(destination) or "."
+    fd, temporary = tempfile.mkstemp(prefix=".m3u-", suffix=".tmp", dir=directory)
+    size = 0
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as file:
+            def emit(line):
+                nonlocal size
+                encoded_size = len((line + "\n").encode("utf-8"))
+                size += encoded_size
+                if size > max_bytes:
+                    raise RuntimeError(
+                        f"M3U oltre il limite di sicurezza ({size / 1024 / 1024:.2f} MB; "
+                        f"limite {max_bytes / 1024 / 1024:.0f} MB). "
+                        "Output precedente preservato."
+                    )
+                file.write(line + "\n")
+
+            header = "#EXTM3U" + (f' url-tvg="{q(epg_url)}"' if epg_url else "")
+            emit(header)
+            for channel in channels:
+                attrs = []
+                if channel.get("tvg_id"):
+                    attrs.append(f'tvg-id="{q(channel["tvg_id"])}"')
+                if channel.get("logo"):
+                    attrs.append(f'tvg-logo="{q(channel["logo"])}"')
+                if channel.get("group"):
+                    attrs.append(f'group-title="{q(channel["group"])}"')
+                emit(
+                    "#EXTINF:-1"
+                    + (" " + " ".join(attrs) if attrs else "")
+                    + "," + q(channel.get("name"))
+                )
+                if channel.get("referer"):
+                    emit(f'#EXTVLCOPT:http-referrer={channel["referer"]}')
+                if channel.get("user_agent"):
+                    emit(f'#EXTVLCOPT:http-user-agent={channel["user_agent"]}')
+                emit(str(channel.get("url") or ""))
+
+        os.replace(temporary, destination)
+        return size
+    except Exception:
+        try:
+            os.remove(temporary)
+        except OSError:
+            pass
+        raise
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -570,6 +652,19 @@ def main():
     argv = [arg for arg in argv if arg != "--follow-links"]
 
     overrides_path = None
+    max_output_mb = 90
+    if "--max-output-mb" in argv:
+        index = argv.index("--max-output-mb")
+        if index + 1 >= len(argv):
+            sys.exit("ERRORE: specificare i MB dopo --max-output-mb")
+        try:
+            max_output_mb = float(argv[index + 1])
+            if max_output_mb <= 0:
+                raise ValueError
+        except ValueError:
+            sys.exit("ERRORE: --max-output-mb richiede un numero maggiore di zero")
+        del argv[index:index + 2]
+
     if "--overrides" in argv:
         index = argv.index("--overrides")
         if index + 1 >= len(argv):
@@ -608,19 +703,27 @@ def main():
 
     total_before_overrides = len(channels)
     channels = apply_overrides(channels, overrides)
+    before_deduplication = len(channels)
+    channels, duplicates_removed = deduplicate_channels(channels)
 
-    with open(argv[1], "w", encoding="utf-8", newline="\n") as file:
-        file.write(to_m3u(channels, overrides.get("epg_url", "")))
+    output_size = write_m3u_atomic(
+        argv[1], channels, overrides.get("epg_url", ""),
+        max_bytes=int(max_output_mb * 1024 * 1024),
+    )
 
     print("")
     print("RIEPILOGO CONVERSIONE")
     print(f"Canali recuperati prima degli overrides: {total_before_overrides}")
+    print(f"Canali dopo gli overrides: {before_deduplication}")
+    print(f"Doppioni identici rimossi (stesso nome, URL e gruppo): {duplicates_removed}")
     print(f"Canali scritti in {argv[1]}: {len(channels)}")
+    print(f"Dimensione M3U: {output_size / 1024 / 1024:.2f} MB")
+    print(f"Limite output configurato: {max_output_mb:g} MB")
     print("Nota: i gruppi non scaricabili sono elencati nei messaggi [warn].")
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, RuntimeError, OSError) as exc: 
+    except (ValueError, RuntimeError, OSError) as exc:
         sys.exit(f"ERRORE: {exc}")
