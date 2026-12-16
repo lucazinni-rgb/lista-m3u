@@ -7,8 +7,8 @@ on:
   push:
     paths:
       - "overrides.json"
-      - "scripts/w3u2m3u.py"
-      - ".github/workflows/w3u-to-m3u.yml"
+      #- "scripts/w3u2m3u.py"
+      #- ".github/workflows/w3u-to-m3u.yml"
 
   workflow_dispatch:
 
