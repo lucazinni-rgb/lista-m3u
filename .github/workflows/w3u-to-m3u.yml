@@ -40,21 +40,55 @@ jobs:
             --overrides overrides.json \
             --follow-links
 
-      - name: Commit solo se le liste sono cambiate
+      - name: Verifica file generati
+        run: |
+          test -s GIO.m3u
+          test -s ZETANO.m3u
+
+          SIZE=$(stat -c%s ZETANO.m3u)
+          MAX_SIZE=2147483648
+
+          echo "Dimensione ZETANO.m3u: $SIZE byte"
+
+          if [ "$SIZE" -ge "$MAX_SIZE" ]; then
+            echo "ERRORE: ZETANO.m3u supera il limite di 2 GiB"
+            exit 1
+          fi
+
+      - name: Pubblica GIO nel repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add -A -- '*.m3u'
+          # Pubblica soltanto GIO
+          git add -A -- GIO.m3u
 
-          if git diff --cached --quiet; then
-            echo "Nessuna modifica"
-            exit 0
+          # Rimuove dal repository eventuali vecchie versioni tracciate
+          git rm --cached --ignore-unmatch ZETANO.m3u z.m3u
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiorna GIO.m3u"
+
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
+
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "GIO.m3u invariato"
           fi
 
-          git commit -m "Aggiorna playlist M3U"
+      - name: Pubblica ZETANO su GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="playlist-latest"
 
-          git fetch origin "${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
-
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Aggiornamento Release esistente"
+            gh release upload "$TAG" ZETANO.m3u --clobber
+          else
+            echo "Creazione prima Release"
+            gh release create "$TAG" ZETANO.m3u \
+              --title "Playlist IPTV" \
+              --notes "Playlist ZETANO aggiornata automaticamente."
+          fi
