@@ -145,6 +145,9 @@ jobs:
             )
 
             for ASSET in "${EXISTING_ASSETS[@]}"; do
+              # Non tocca eventuali asset estranei alle playlist M3U.
+              [[ "$ASSET" == *.m3u ]] || continue
+
               KEEP=0
               for FILE in "${LARGE_FILES[@]}"; do
                 if [[ "$(basename "$FILE")" == "$ASSET" ]]; then
