@@ -79,11 +79,21 @@ jobs:
 
           echo "Root con playlist generate: ${#GENERATED[@]}"
 
+          # Rimuove prima le vecchie playlist tracciate da Git.
+          # È importante farlo PRIMA di copiare i nuovi file:
+          # altrimenti git rm eliminerebbe anche le playlist appena generate.
+          while IFS= read -r -d '' OLD_FILE; do
+            git rm -f -- "$OLD_FILE"
+          done < <(git ls-files -z -- '*.m3u')
+
+          # Ricrea la directory dopo la rimozione delle versioni precedenti.
           rm -rf "$PLAYLIST_DIR"
           mkdir -p "$PLAYLIST_DIR"
 
           LARGE_FILES=()
 
+          # Copia le nuove playlist piccole nel repository;
+          # conserva quelle grandi per il caricamento nella GitHub Release.
           for FILE in "${GENERATED[@]}"; do
             NAME=$(basename "$FILE")
             SIZE=$(stat -c%s "$FILE")
@@ -104,13 +114,7 @@ jobs:
             fi
           done
 
-          # Le playlist sono artefatti generati: rimuove le precedenti
-          # versioni tracciate, anche se erano nella root del repository.
-          while IFS= read -r -d '' OLD_FILE; do
-            git rm -f -- "$OLD_FILE"
-          done < <(git ls-files -z -- '*.m3u')
-
-          # Aggiunge tutte e sole le playlist sotto soglia.
+          # Aggiunge le nuove playlist sotto soglia al repository.
           git add -A -- "$PLAYLIST_DIR"
 
           if ! git diff --cached --quiet; then
