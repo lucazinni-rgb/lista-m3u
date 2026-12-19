@@ -32,63 +32,156 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Converti
+      - name: Verifica sintassi Python
         run: |
+          python -m py_compile scripts/w3u2m3u.py
+
+      - name: Converti tutte le root
+        run: |
+          set -euo pipefail
+
+          OUTPUT_DIR="$RUNNER_TEMP/w3u-generated"
+          rm -rf "$OUTPUT_DIR"
+          mkdir -p "$OUTPUT_DIR"
+
           python scripts/w3u2m3u.py \
             "https://repotlwsgroup.altervista.org/index/upload/z.w3u" \
-            z.m3u \
+            "$OUTPUT_DIR/z.m3u" \
             --overrides overrides.json \
             --follow-links
 
-      - name: Verifica file generati
+          echo "OUTPUT_DIR=$OUTPUT_DIR" >> "$GITHUB_ENV"
+
+      - name: Pubblica dinamicamente le playlist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          test -s GIO.m3u
-          test -s ZETANO.m3u
+          set -euo pipefail
 
-          SIZE=$(stat -c%s ZETANO.m3u)
-          MAX_SIZE=2147483648
+          PLAYLIST_DIR="playlists"
+          TAG="playlists-latest"
 
-          echo "Dimensione ZETANO.m3u: $SIZE byte"
+          # Soglia prudenziale per Git normale: 90 MiB.
+          REPO_LIMIT=$((90 * 1024 * 1024))
 
-          if [ "$SIZE" -ge "$MAX_SIZE" ]; then
-            echo "ERRORE: ZETANO.m3u supera il limite di 2 GiB"
+          # Limite massimo per ogni asset GitHub Release: 2 GiB.
+          RELEASE_LIMIT=$((2 * 1024 * 1024 * 1024))
+
+          mapfile -d '' -t GENERATED < <(
+            find "$OUTPUT_DIR" -maxdepth 1 -type f -name '*.m3u' -print0 | sort -z
+          )
+
+          if (( ${#GENERATED[@]} == 0 )); then
+            echo "ERRORE: la conversione non ha generato alcuna playlist."
             exit 1
           fi
 
-      - name: Pubblica GIO nel repository
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          echo "Root con playlist generate: ${#GENERATED[@]}"
 
-          # Pubblica soltanto GIO
-          git add -A -- GIO.m3u
+          rm -rf "$PLAYLIST_DIR"
+          mkdir -p "$PLAYLIST_DIR"
 
-          # Rimuove dal repository eventuali vecchie versioni tracciate
-          git rm --cached --ignore-unmatch ZETANO.m3u z.m3u
+          LARGE_FILES=()
+
+          for FILE in "${GENERATED[@]}"; do
+            NAME=$(basename "$FILE")
+            SIZE=$(stat -c%s "$FILE")
+
+            echo "Playlist: $NAME ($SIZE byte)"
+
+            if (( SIZE >= RELEASE_LIMIT )); then
+              echo "ERRORE: $NAME raggiunge o supera il limite di 2 GiB."
+              exit 1
+            fi
+
+            if (( SIZE < REPO_LIMIT )); then
+              cp -- "$FILE" "$PLAYLIST_DIR/$NAME"
+              echo "  -> repository"
+            else
+              LARGE_FILES+=("$FILE")
+              echo "  -> GitHub Release"
+            fi
+          done
+
+          # Le playlist sono artefatti generati: rimuove le precedenti
+          # versioni tracciate, anche se erano nella root del repository.
+          while IFS= read -r -d '' OLD_FILE; do
+            git rm -f -- "$OLD_FILE"
+          done < <(git ls-files -z -- '*.m3u')
+
+          # Aggiunge tutte e sole le playlist sotto soglia.
+          git add -A -- "$PLAYLIST_DIR"
 
           if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna GIO.m3u"
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
 
+            git commit -m "Aggiorna playlist M3U"
             git fetch origin "${GITHUB_REF_NAME}"
             git rebase "origin/${GITHUB_REF_NAME}"
-
             git push origin "HEAD:${GITHUB_REF_NAME}"
           else
-            echo "GIO.m3u invariato"
+            echo "Nessuna modifica alle playlist nel repository."
           fi
 
-      - name: Pubblica ZETANO su GitHub Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          TAG="playlist-latest"
-
+          # Se ci sono file grandi, crea la Release se manca.
+          RELEASE_EXISTS=0
           if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "Aggiornamento Release esistente"
-            gh release upload "$TAG" ZETANO.m3u --clobber
-          else
-            echo "Creazione prima Release"
-            gh release create "$TAG" ZETANO.m3u \
-              --title "Playlist IPTV" \
-              --notes "Playlist ZETANO aggiornata automaticamente."
+            RELEASE_EXISTS=1
           fi
+
+          if (( ${#LARGE_FILES[@]} > 0 )) && (( RELEASE_EXISTS == 0 )); then
+            gh release create "$TAG" \
+              --title "Playlist IPTV" \
+              --notes "Playlist generate automaticamente dalle root della W3U principale."
+            RELEASE_EXISTS=1
+          fi
+
+          # Sincronizza gli asset: elimina quelli non più generati.
+          if (( RELEASE_EXISTS == 1 )); then
+            mapfile -t EXISTING_ASSETS < <(
+              gh release view "$TAG" --json assets --jq '.assets[].name'
+            )
+
+            for ASSET in "${EXISTING_ASSETS[@]}"; do
+              KEEP=0
+              for FILE in "${LARGE_FILES[@]}"; do
+                if [[ "$(basename "$FILE")" == "$ASSET" ]]; then
+                  KEEP=1
+                  break
+                fi
+              done
+
+              if (( KEEP == 0 )); then
+                gh release delete-asset "$TAG" "$ASSET" --yes
+              fi
+            done
+
+            if (( ${#LARGE_FILES[@]} > 0 )); then
+              gh release upload "$TAG" "${LARGE_FILES[@]}" --clobber
+            fi
+          fi
+
+          # Pubblica il riepilogo con tutti gli URL effettivi.
+          {
+            echo "## Playlist generate"
+            echo
+            for FILE in "${GENERATED[@]}"; do
+              NAME=$(basename "$FILE")
+              SIZE=$(stat -c%s "$FILE")
+
+              if (( SIZE < REPO_LIMIT )); then
+                URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_REF_NAME}/playlists/${NAME}"
+                DEST="Repository"
+              else
+                URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${NAME}"
+                DEST="GitHub Release"
+              fi
+
+              echo "- **$NAME** — $DEST — $SIZE byte"
+              echo "  $URL"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          echo "Pubblicazione completata."
