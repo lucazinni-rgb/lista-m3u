@@ -285,16 +285,67 @@ def parse_m3u(raw, group, base_url):
 
 # ---------------------------------------------------------------- W3U -> lista canali
 
-def is_hidden(group, hidden):
-    group_cf = group.casefold()
+def normalize_group_path(path):
+    """Normalizza percorsi configurati con '/' o ' / ' come separatore."""
+    return " / ".join(
+        part.strip()
+        for part in str(path or "").replace("\\", "/").split("/")
+        if part.strip()
+    ).casefold()
+
+
+def is_included(group, included):
+    """True se il gruppo è un percorso incluso o un suo discendente."""
+    group_cf = normalize_group_path(group)
     return any(
         group_cf == item or group_cf.startswith(item + " / ")
-        for item in hidden
+        for item in included
     )
 
 
-def walk(node, group, follow, depth, out, hidden=frozenset(), base_url=None):
-    for station in node.get("stations", []) or []:
+def has_included_descendant(group, included):
+    """True se il gruppo è antenato di almeno un percorso incluso."""
+    group_cf = normalize_group_path(group)
+    return any(item.startswith(group_cf + " / ") for item in included)
+
+
+def is_hidden(group, hidden, included=frozenset()):
+    """
+    Un gruppo nascosto resta attraversabile se contiene un percorso incluso.
+    I suoi canali diretti restano comunque esclusi: viene incluso solo il
+    percorso indicato in include_groups e i suoi discendenti.
+    """
+    group_cf = normalize_group_path(group)
+    hidden_match = any(
+        group_cf == item or group_cf.startswith(item + " / ")
+        for item in hidden
+    )
+    return (
+        hidden_match
+        and not is_included(group, included)
+        and not has_included_descendant(group, included)
+    )
+
+
+def channels_are_hidden(group, hidden, included=frozenset()):
+    """Decide se escludere i canali diretti di un gruppo."""
+    group_cf = normalize_group_path(group)
+    hidden_match = any(
+        group_cf == item or group_cf.startswith(item + " / ")
+        for item in hidden
+    )
+    return hidden_match and not is_included(group, included)
+
+
+def walk(
+    node, group, follow, depth, out,
+    hidden=frozenset(), base_url=None, included=frozenset()
+):
+    stations = node.get("stations", []) or []
+    if channels_are_hidden(group, hidden, included):
+        stations = []
+
+    for station in stations:
         if not station.get("url"):
             continue
 
@@ -316,13 +367,13 @@ def walk(node, group, follow, depth, out, hidden=frozenset(), base_url=None):
             ) if part
         )
 
-        if is_hidden(group_name, hidden):
+        if is_hidden(group_name, hidden, included):
             continue
 
         if subgroup.get("stations") or subgroup.get("groups"):
             walk(
                 subgroup, group_name, follow, depth, out,
-                hidden, base_url
+                hidden, base_url, included
             )
             continue
 
@@ -369,7 +420,7 @@ def walk(node, group, follow, depth, out, hidden=frozenset(), base_url=None):
             else:
                 walk(
                     content, group_name, follow, depth + 1, group_channels,
-                    hidden, final_url or base_url
+                    hidden, final_url or base_url, included
                 )
 
             # Commit del gruppo: nessuna voce significa nessun gruppo in M3U.
@@ -425,7 +476,7 @@ def rule_matches(rule, channel):
     return conditions > 0
 
 
-def apply_overrides(channels, overrides):
+def apply_overrides(channels, overrides, included=frozenset()):
     for channel in channels:
         channel["orig_name"] = channel["name"]
         channel["orig_group"] = channel["group"]
@@ -461,13 +512,14 @@ def apply_overrides(channels, overrides):
         )
 
     hidden_groups = {
-        item.strip().casefold()
+        normalize_group_path(item)
         for item in overrides.get("hide_groups", [])
     }
 
     channels = [
         channel for channel in channels
-        if not channel["hide"] and not is_hidden(channel["group"], hidden_groups)
+        if not channel["hide"]
+        and not is_hidden(channel["group"], hidden_groups, included)
     ]
 
     for extra in overrides.get("add", []):
@@ -556,8 +608,12 @@ def main():
             )
 
     hidden = {
-        item.strip().casefold()
+        normalize_group_path(item)
         for item in overrides.get("hide_groups", [])
+    }
+    included = {
+        normalize_group_path(item)
+        for item in overrides.get("include_groups", [])
     }
 
     kind, root_content, root_url = load(argv[0])
@@ -579,7 +635,7 @@ def main():
 
             # Un root nascosto va escluso prima di walk(): non deve essere
             # elaborato né comparire tra i file M3U da generare.
-            if is_hidden(root_name, hidden):
+            if is_hidden(root_name, hidden, included):
                 print(
                     f"[info] root '{root_name}' presente in hide_groups: "
                     "ignorato (nessun file generato)"
@@ -590,7 +646,7 @@ def main():
             current_channels = []
             walk(
                 {"groups": [root_node]}, "", follow, 0, current_channels,
-                hidden, root_url
+                hidden, root_url, included
             )
             for channel in current_channels:
                 channel["_root"] = root_name
@@ -600,7 +656,10 @@ def main():
         root_name = "ROOT"
         root_names.append(root_name)
         current_channels = []
-        walk(root_content, "", follow, 0, current_channels, hidden, root_url)
+        walk(
+            root_content, "", follow, 0, current_channels,
+            hidden, root_url, included
+        )
         for channel in current_channels:
             channel["_root"] = root_name
         root_channels[root_name] = current_channels
@@ -615,7 +674,7 @@ def main():
     # Applica le regole una sola volta sull'insieme completo, così gli
     # overrides non vengono ripetuti. Le voci aggiunte manualmente (add)
     # vengono assegnate al primo root.
-    all_channels = apply_overrides(all_channels, overrides)
+    all_channels = apply_overrides(all_channels, overrides, included)
     first_root = root_names[0] if root_names else "ROOT"
     for channel in all_channels:
         channel.setdefault("_root", first_root)
